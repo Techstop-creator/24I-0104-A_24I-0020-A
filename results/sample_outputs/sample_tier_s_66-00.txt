@@ -21,7 +21,7 @@ Tier: S | Scenario 1: Delta Flood
   Greedy EFT : count=9, total_value=577
 
 [Module D - Emergency Priority Queue]
-  Released=31, MaxWait=24, WeightedWait=534, ChecksumMatch=checksum_match=True
+  Released=31, MaxWait=24, WeightedWait=534, ChecksumMatch=True
   First 5 dispatches (tick, alarm_id, arr_tick, priority): [(0, 1, 0, 4), (2, 4, 2, 7), (3, 2, 2, 6), (4, 5, 4, 10), (5, 8, 4, 9)]
 
 [Module E - Radio Logs]

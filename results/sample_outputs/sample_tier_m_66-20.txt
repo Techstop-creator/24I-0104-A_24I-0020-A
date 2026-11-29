@@ -23,7 +23,7 @@ Tier: M | Scenario 3: Coastal Cyclone
   Greedy EFT : count=3, total_value=157
 
 [Module D - Emergency Priority Queue]
-  Released=425, MaxWait=372, WeightedWait=66607, ChecksumMatch=checksum_match=True
+  Released=425, MaxWait=372, WeightedWait=66607, ChecksumMatch=True
   First 5 dispatches (tick, alarm_id, arr_tick, priority): [(0, 1, 0, 1), (1, 4, 1, 6), (2, 6, 2, 10), (3, 5, 2, 8), (4, 7, 4, 6)]
 
 [Module E - Radio Logs]

@@ -1,6 +1,6 @@
 # LIFELINE: Algorithmic Relief-Command Engine (Phase 2)
 
-**Course:** Design and Analysis of Algorithms (CS/AI)  
+**Course:** Design and Analysis of Algorithms (BS AI)  
 **Degree:** BS Artificial Intelligence (AI)  
 **Institution:** National University of Computer and Emerging Sciences (FAST-NUCES), Islamabad Campus  
 **Group Number:** `66` | **Section:** `AI-A`  

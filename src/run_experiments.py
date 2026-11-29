@@ -382,7 +382,7 @@ def _format_sample_case(case_data, case_res):
         f"  Greedy EFT : count={m['C']['baseline']['count']}, total_value={m['C']['baseline']['total_value']}",
         "",
         "[Module D - Emergency Priority Queue]",
-        f"  Released={m['D']['primary']['released_count']}, MaxWait={m['D']['primary']['max_wait_ticks']}, WeightedWait={m['D']['primary']['weighted_wait']}, ChecksumMatch={m['D']['meta']['advantage']}",
+        f"  Released={m['D']['primary']['released_count']}, MaxWait={m['D']['primary']['max_wait_ticks']}, WeightedWait={m['D']['primary']['weighted_wait']}, ChecksumMatch={m['D']['primary']['order_checksum'] == m['D']['baseline']['order_checksum']}",
         f"  First 5 dispatches (tick, alarm_id, arr_tick, priority): {m['D']['primary']['first_10'][:5]}",
         "",
         "[Module E - Radio Logs]",

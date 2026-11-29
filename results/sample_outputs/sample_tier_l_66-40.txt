@@ -22,7 +22,7 @@ Tier: L | Scenario 5: Landslide Corridor
   Greedy EFT : count=52, total_value=2229
 
 [Module D - Emergency Priority Queue]
-  Released=2178, MaxWait=1933, WeightedWait=1650647, ChecksumMatch=checksum_match=True
+  Released=2178, MaxWait=1933, WeightedWait=1650647, ChecksumMatch=True
   First 5 dispatches (tick, alarm_id, arr_tick, priority): [(0, 1, 0, 1), (1, 3, 1, 4), (2, 2, 1, 2), (3, 5, 3, 8), (4, 6, 4, 10)]
 
 [Module E - Radio Logs]
