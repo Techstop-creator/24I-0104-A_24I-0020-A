@@ -10,11 +10,9 @@ venv/
 # Packaging archives
 *.zip
 
-# Local build / utility scripts
+# Local utility scripts
 create_submission_zip.py
-generate_documents.py
-generate_docx.py
-setup_github_and_collaborators.py
+generate_report.py
 
 # Assignment prompt docs
 Project Phase 1.docx
