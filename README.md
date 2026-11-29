@@ -1,222 +1,160 @@
-# LIFELINE: Algorithmic Relief-Command Engine (Phase 1)
+# LIFELINE: Algorithmic Relief-Command Engine (Phase 2)
 
-**Course:** Design and Analysis of Algorithms  
+**Course:** Design and Analysis of Algorithms (CS/AI)  
 **Degree:** BS Artificial Intelligence (AI)  
 **Institution:** National University of Computer and Emerging Sciences (FAST-NUCES), Islamabad Campus  
-**Group Number:** 66 | **Section:** AI-A  
-**Team Members:**  
-* **Member 1:** Irtaza Shahid | Roll No: `24I-0104` | Section: `AI-A`  
+**Group Number:** `66` | **Section:** `AI-A`  
+**Team Members:**
+* **Member 1:** Irtaza Shahid | Roll No: `24I-0104` | Section: `AI-A`
 * **Member 2:** Muhammad Harris | Roll No: `24I-0020` | Section: `AI-A`  
-**GitHub Repository:** [https://github.com/Techstop-creator/24I-0104-A_24I-0020-A](https://github.com/Techstop-creator/24I-0104-A_24I-0020-A)  
+**GitHub Repository:** [https://github.com/Techstop-creator/24I-0104-A_24I-0020-A](https://github.com/Techstop-creator/24I-0104-A_24I-0020-A)
 
 ---
 
-## 1. Quick-Start Guide
+## 1. Setup & Dependencies
 
-### A. Reproduce Dataset from Group Seed ($s = 66$)
-To generate the master 50-case workbook (`cases.xlsx`) from scratch using the deterministic seed:
+### Requirements
+- **Python:** `3.10+` (verified on Python `3.13.1`)
+- **External Libraries:**
+  - `openpyxl` — reads and writes `.xlsx` workbooks (`cases.xlsx`, `results/results.xlsx`)
+  - `matplotlib` & `numpy` — generates runtime, memory, quality, and asymptotic scaling plots
+  - `reportlab` — compiles the final project report (`report.pdf`)
+- **Standard Library Only (Core Solvers & Tests):** All 9 decision modules (`src/modules/mod_a_*.py` through `mod_i_*.py`), data loader (`src/data_loader.py`), validation layer (`src/validation.py`), campaign coordinator (`src/campaign.py`), and test suite (`tests/`) rely strictly on Python built-ins (`math`, `heapq`, `collections`, `bisect`, `itertools`, `random`, `time`, `tracemalloc`, `unittest`).
+
+### Installation
+```bash
+pip install openpyxl matplotlib numpy reportlab
+```
+
+---
+
+## 2. Run Commands
+
+### A. Run the Complete Campaign Coordinator (Single-Command Engine)
+Loads `cases.xlsx`, validates all 50 cases, executes all 9 decision modules (primary and baseline), measures wall-clock latency & peak memory, and writes `results/results.csv`:
+```bash
+python -m src.campaign --input cases.xlsx --out-csv results/results.csv
+```
+Optional flags:
+- `--no-mem` to skip `tracemalloc` memory profiling for fast execution
+- `--cases 66-00 66-47 66-48` to run specific case IDs
+
+### B. Run Full Experiments, Plots, Tables, Sample Outputs & Prediction Log
+Reproduces all metrics (`results/results.csv`, `results/results.xlsx`), charts (`results/plots/*.png`), comparison tables (`results/comparison_tables/*`), sample logs (`results/sample_outputs/*`), and `prediction_log.md`:
+```bash
+python -m src.run_experiments
+```
+
+### C. Run the Complete Test Suite (Unit, Integration, Reference & Fault-Injection)
+```bash
+python -m unittest discover -s tests -v
+```
+*(All 24 tests across `test_unit.py`, `test_reference.py`, `test_integration.py`, and `test_fault.py` pass.)*
+
+### D. Reproduce Input Dataset (`cases.xlsx`) & Phase 1 Validation Audit
 ```bash
 python generator/main.py --seed 66 --output cases.xlsx
-```
-*(Or navigate into `generator/` and run `python main.py --seed 66 --output ../cases.xlsx`).*
-
-### B. Run the Zero-Trust Validator
-To validate `cases.xlsx` against all structural, topological, combinatorial, signature, variety, and trap rules (V1 through V8):
-```bash
 python validator/validator.py cases.xlsx
-```
-**Expected Output:**
-```text
-PASS! All 50 cases strictly comply with V1 through V8.
-```
-
-### C. Run Full Test Suite & Negative Rejection Audit
-To validate `cases.xlsx` and verify that the validator correctly rejects all 10 corrupted test cases in `validator/tests/`:
-```bash
-python validator/run_suite.py validation_report.txt
-```
-**Expected Output:**
-```text
-SUMMARY: Master dataset PASS. Rejection audit: 10/10 broken copies correctly rejected.
-Consolidated report written to validation_report.txt
-```
-
-### D. Compile Documentation PDFs (ReportLab)
-To regenerate the 2-page `approach_note.pdf` and strictly 2-page `proposal.pdf`:
-```bash
-python generate_documents.py
-```
-
-### E. Build Final Submission Archive
-To create the official submission ZIP archive matching class naming conventions:
-```bash
-python create_submission_zip.py
 ```
 
 ---
 
-## 2. Directory Structure
+## 3. Directory Structure
 
 ```text
 24I-0104-A_24I-0020-A/
-├── README.md                                         # Master documentation & replication guide
-├── approach.md                                       # Markdown version of 4-part approach note
-├── approach_note.pdf                                 # Formatted 2-page approach note (PDF)
-├── approach_note.docx                                # Editable Word version of approach note
-├── proposal.pdf                                      # Strictly 2-page algorithm proposal (PDF)
-├── members.txt                                       # Team credentials, section & group seed
-├── repository.txt                                    # Private GitHub repository URL
-├── cases.xlsx                                        # Master dataset (50 cases across 20 sheets)
-├── validation_report.txt                             # Validator PASS output & negative rejection logs
-├── create_submission_zip.py                         # Automated packager for official ZIP
-├── generate_documents.py                             # ReportLab generator for 2-page PDFs
-├── generate_docx.py                                  # Python-docx generator for Word documents
-├── setup_github_and_collaborators.py                 # GitHub REST API automation utility
-├── generator/
-│   ├── main.py                                       # Excel serializer & natural sorting engine
-│   ├── case_generator.py                             # Algorithmic case synthesizer for Tiers S, M, L, X
-│   ├── algorithms.py                                 # Exact combinatorial DP & heuristic solvers
-│   └── README.md                                     # One-command generator replication guide
-└── validator/
-    ├── validator.py                                  # Independent zero-trust validator (Checks V1–V8)
-    ├── create_broken_tests.py                        # Negative test case generator
-    ├── run_suite.py                                  # Automated test suite runner
-    ├── README.md                                     # Validator documentation
-    └── tests/                                        # 10 corrupted test cases for rejection audit
-        ├── case_00_broken_1_V1_bad_sheet.xlsx
-        ├── case_00_broken_2_V2_crate_weight.xlsx
-        ├── case_00_broken_3_V3_dangling_target.xlsx
-        ├── case_00_broken_4_V4_disconnected_graph.xlsx
-        ├── case_00_broken_5_V5_wrong_claim.xlsx
-        ├── case_20_broken_1_V2_bad_penalty.xlsx
-        ├── case_20_broken_2_V4_overlapping_waves.xlsx
-        ├── case_20_broken_3_V5_bad_pattern_count.xlsx
-        ├── case_20_broken_4_V6_unsat_3sat.xlsx
-        └── case_20_broken_5_V6_invalid_rations.xlsx
+├── README.md                              # Setup, problem definitions, recommendations & limitations
+├── prediction_log.md                      # 50-case decision & prediction log across Modules A–I
+├── report.pdf                             # Final Phase 2 technical evaluation report
+├── cases.xlsx                             # Master 50-case workbook (20 sheets, seed 66)
+├── members.txt                            # Official team roster & section
+├── repository.txt                         # GitHub repository URL
+├── src/
+│   ├── data_loader.py                     # 20-sheet openpyxl parser into structured CaseData dicts
+│   ├── validation.py                      # Input precondition & topology validator (ValidationError)
+│   ├── campaign.py                        # Campaign coordinator (timing + tracemalloc + CSV writer)
+│   ├── run_experiments.py                 # Experiment suite, charts, tables & prediction log builder
+│   └── modules/
+│       ├── mod_a_inventory.py             # Module A: 0/1 Knapsack DP (GCD-scaled) vs Greedy ratio
+│       ├── mod_b_routing.py               # Module B: Dijkstra + wave closures vs BFS fewest-roads
+│       ├── mod_c_scheduling.py            # Module C: Weighted Interval DP vs Greedy EFT
+│       ├── mod_d_queue.py                 # Module D: Binary Max-Heap vs Unsorted linear scan
+│       ├── mod_e_radio.py                 # Module E: KMP + Wagner-Fischer + Huffman vs Naive/6-bit
+│       ├── mod_f_network.py               # Module F: Kruskal MST + DSU vs BFS Spanning Tree
+│       ├── mod_g_chains.py                # Module G: Matrix Chain DP & Drum Cut DP vs Greedy/Seq
+│       ├── mod_h_hard.py                  # Module H: DPLL 3-SAT, Bitset SubsetSum, TSP, Vertex Cover
+│       └── mod_i_nearest.py               # Module I: Closest Pair D&C & Karatsuba vs O(n^2)/O(D^2)
+├── tests/
+│   ├── test_unit.py                       # Handcrafted unit & edge-case tests per module
+│   ├── test_reference.py                  # Exact verification against all 20 Tier-S claims & traps
+│   ├── test_integration.py                # End-to-end multi-tier campaign & CSV export verification
+│   └── test_fault.py                      # Fault-injection tests + broken workbook rejection
+├── results/
+│   ├── results.csv                        # Raw benchmark measurements (450 module runs)
+│   ├── results.xlsx                       # Multi-sheet summary workbook
+│   ├── plots/                             # 4 publication-grade runtime, memory & scaling figures
+│   ├── comparison_tables/                 # Module summary, tier scaling & trap audit tables
+│   └── sample_outputs/                    # Detailed outputs for Tier S, M, L & X cases
+├── generator/                             # Deterministic 50-case dataset generator (seed 66)
+└── validator/                             # Zero-trust Phase 1 dataset validator & broken copies
 ```
 
 ---
 
-## 3. Dataset Architecture (`cases.xlsx`)
+## 4. Formal Problem Definitions & Implemented Algorithms
 
-The workbook contains **exactly 20 sheets in exact order**, with zero formulas, pure integer values, plain ASCII text, and rows sorted by `case_id` ascending, then by the second column ascending:
-
-| # | Sheet Name | Second Column (Sort Key) | Description & Rules |
-| :-: | :--- | :--- | :--- |
-| **1** | `cases` | `group_seed` | 50 rows ($k=00 \dots 49$). Metadata, targets (distinct S/H, not HQ), bounds. |
-| **2** | `crates` | `crate_id` | Weight ($1\dots 20$), value ($10\dots 100$), expiry ($0\dots 999$), distinct 8-digit serials. |
-| **3** | `locations` | `loc_id` | Node 0 is HQ (D, penalty 0). Penalties $\in \{0, 1, 2, 4, 6\}$. $\ge 1$ Shelter and Hospital. |
-| **4** | `roads` | `road_no` | Connected undirected graph ($E \in [V-1, 3V]$). Cost of $u \to v$ is $\text{minutes} + \text{penalty}(v)$. |
-| **5** | `waves` | `wave_no` | 2 to 5 disjoint closure waves; each wave has $1 \dots \max(1, \lfloor E/4 \rfloor)$ closed roads. |
-| **6** | `radio_log` | `part` | 38-symbol alphabet (`A-Z`, `0-9`, `_`, `-`). Text chunked $\le 10,000$ symbols per row. |
-| **7** | `radio_patterns` | `pattern_no` | Exactly 6 patterns of lengths 2, 4, 8, 12, 20, 40 with exact overlapping counts. |
-| **8** | `radio_reports` | `report_a` | Two text reports. `edit_bound` is within $[\text{Levenshtein}(a, b), \text{len}(a) + \text{len}(b)]$. |
-| **9** | `windows` | `window_id` | Rescue time intervals ($0 \le \text{start} < \text{finish} \le 1440$). At least 2 pairs touch. |
-| **10**| `incidents` | `alarm_id` | Ticks non-decreasing. Priorities $1 \dots 10$. On M/L, rate $\in [1.2, 1.8]$ alarms/tick. |
-| **11**| `sites` | `site_no` | Coordinates $x, y \in [0, 999]$. No two sites equal. |
-| **12**| `tour` | `step` | Permutation of all sites starting at Site 0 with closed Manhattan distance. |
-| **13**| `pipeline_dims` | `idx` | Matrix chain dimensions $d_0 \dots d_n$ ($n+1$ integers in $[2, 100]$). |
-| **14**| `drum_prices` | `length` | Prices for cutting length $1 \dots L$ (positive integers $\le 500$, not all proportional). |
-| **15**| `sensor_edges` | `u` | Sensor network graph ($u < v$, no loops, no multi-edges, $\ge n-1$ edges). |
-| **16**| `sensor_cover` | `node` | Planted vertex cover of size $k \in [2, n/2]$ touching every edge in `sensor_edges`. |
-| **17**| `safety_rules` | `rule_no` | 3-SAT clauses with 3 distinct non-zero literals. Ratio $M/N \in [2.0, 6.0]$. |
-| **18**| `safety_planted` | `switch` | Planted truth assignment vector $A \in \{0, 1\}^N$ satisfying every 3-SAT rule. |
-| **19**| `rations` | `item` | Subset sum items. Values with `planted == 1` sum exactly to `rations_target`. |
-| **20**| `claims` | `cargo_opt` | **Tier S only (20 rows).** Exact global optima for 6 benchmark algorithms. |
+| Module | Problem Definition | Primary Algorithm & Complexity | Baseline Algorithm & Complexity |
+| :--- | :--- | :--- | :--- |
+| **A. Relief Inventory** | Given $N$ indivisible crates $(w_i, v_i)$ and truck capacity $W$, choose $S \subseteq \{1..N\}$ maximizing $\sum_{i \in S} v_i$ subject to $\sum_{i \in S} w_i \le W$. | **0/1 Knapsack DP** with $\gcd$ weight scaling & backtracking: $O(N \cdot W/g)$ time, $O(N \cdot W/g)$ bool trace. | **Greedy Density** (`v_i / w_i` descending): $O(N \log N)$. |
+| **B. Route Planning** | Given road graph $(V, E)$, HQ node `0`, node penalties $p(v)$, edge minutes $m(u,v)$, and cumulative closure waves $W_k$, find cheapest routes to targets $u \to v$ with step cost $m(u,v) + p(v)$ and track reachability. | **Dijkstra (Min-Heap)** across Wave $0..K$: $O(K(V+E)\log V)$. | **Unweighted BFS** (fewest hops evaluated under true step costs): $O(V+E)$. |
+| **C. Rescue Scheduling** | Given $M$ rescue intervals $[s_i, f_i)$ with values $v_i$ (`0 <= s < f <= 1440`), select pairwise compatible windows ($f_i \le s_j$) maximizing total value (and count). | **Weighted Interval DP** + `bisect_right` predecessor search: $O(M \log M)$. | **Greedy Earliest Finish Time (EFT)**: $O(M \log M)$ (optimizes count only). |
+| **D. Emergency Queue** | Process $A$ alarms arriving at non-decreasing ticks with urgency $p \in [1, 10]$; release 1 highest-priority alarm per tick (FIFO tie-break on arrival tick & ID). | **Binary Max-Heap** (`heapq` with `(-prio, tick, id)`): $O(A \log A)$. | **Unsorted Linear Scan**: $O(A^2)$. |
+| **E. Radio Logs** | (1) Find all overlapping positions of 6 patterns in log of length $N$; (2) compute min edit distance & script between two reports; (3) minimize prefix-free encoding bits. | **KMP** $O(N+P)$, **Wagner-Fischer DP** $O(L_1 L_2)$, **Huffman Tree** $O(S \log S)$. | **Naive Search** $O(N \cdot P)$, **Positional Diff**, **Fixed 6-bit Code**. |
+| **F. Network Planning** | Connect all reachable locations in $(V, E)$ minimizing total cable weight $\sum c(e)$ (plus post-wave spanning forest). | **Kruskal MST + DSU** (path compression + union by rank): $O(E \log E)$. | **BFS Spanning Tree** from HQ: $O(V+E)$. |
+| **G. Chains & Cuts** | (1) Minimize scalar multiplications across $n$ pipeline matrices; (2) cut cable drum of length $L$ for maximum revenue given non-linear prices. | **Matrix Chain 2D DP** $O(n^3)$ & **Unbounded Drum Cutting DP** $O(L^2)$. | **Left-to-Right Sequential** $O(n)$ & **Greedy Density Cutting**. |
+| **H. Hard Planning** | Solve (1) **3-SAT** safety switches, (2) **Subset Sum** rations, (3) closed Manhattan **TSP**, and (4) **Minimum Vertex Cover** on sensor graph. | **DPLL** (unit prop + pure literal), **Bitset Subset Sum DP**, **Held-Karp / B&B / NN+2-Opt**, **FPT B&B / DegreeGreedy+Prune**. | **Random Walk-100**, **Greedy Largest-First**, **Nearest-Neighbor**, **2-Approx Matching**. |
+| **I. Nearest & Checksums** | (1) Find pair of sites at min squared Euclidean distance; (2) multiply two long decimal serial blocks. | **Divide & Conquer Closest Pair** $O(n \log n)$ & **Base-$10^4$ Karatsuba** $O(D^{1.585})$. | **Brute-Force Pairs** $O(n^2)$ & **Grade-School Multiplication** $O(D^2)$. |
 
 ---
 
-## 4. Disaster Scenarios & Mathematical Signatures
+## 5. Experimental Highlights & Recommendations
 
-For cases $k = 0 \dots 45$, the scenario is strictly assigned as `(k mod 6) + 1`:
+### Empirical Verification Summary (`50/50` Cases)
+- **Tier-S Exact Claims:** `80 / 80` exact matches verified across `cargo_opt`, `window_count_opt`, `window_value_opt`, `drum_opt`, `tour_opt`, and `cover_min`.
+- **Hostile Traps Defeated (`66-46` to `66-49`):**
+  - **Case `66-46` (Dock-Order Monotone):** 1,600 crates solved cleanly (`DP=50,572`, `Karatsuba=156.80 ms` vs `Grade-School=700.62 ms`).
+  - **Case `66-47` (Best-Looking Crate):** DP achieves optimal `96` while Greedy collapses to `55` (`57.29%` — defeated `<= 60%` trap).
+  - **Case `66-48` (Shortest-Looks-Cheapest):** Dijkstra achieves target cost sum `12` (`9.40 ms`), whereas BFS incurs `134` (**11.17x penalty**).
+  - **Case `66-49` (Near-Miss 60k Log):** KMP completes in `90.76 ms` vs Naive `456.67 ms` (`5.03x` faster), finding `119,942` overlaps; single-symbol Huffman compresses `360,000` bits to `60,000` (`83.33%` reduction).
 
-```mermaid
-flowchart LR
-    S1["1. Delta Flood<br>• Avg deg: 2.2 - 3.2<br>• >=40% Penalty >= 2<br>• >=3 Waves<br>• Food/Water >= 55%"]
-    S2["2. Mountain Earthquake<br>• Avg deg: 2.0 - 2.6<br>• Med/Tools >= 45%<br>• Mean alarm prio >= 6.0"]
-    S3["3. Coastal Cyclone<br>• >=25% Shelters<br>• >=3 Waves<br>• Window overlap >= 2.0<br>• Uses >= 30 symbols"]
-    S4["4. Urban Flash Flood<br>• Avg deg >= 3.5<br>• M/L Alarms/tick: 1.2-1.8<br>• Rare crates >= 10%"]
-    S5["5. Landslide Corridor<br>• Avg deg <= 2.4, Max deg <= 4<br>• Farthest node >= floor(V/4)<br>• >=3 Waves<br>• Target isolated"]
-    S6["6. Outbreak Camp<br>• Med/Water >= 55%<br>• >=50% Expire <= 300<br>• One symbol >= 25% log"]
-```
-
----
-
-## 5. Hostile Traps (Cases 46 to 49, Tier X)
-
-* **Case 46 (Dock-Order Trap | Story 5):** 1,600 crates pre-sorted monotonically in non-decreasing order across 5 fields (`weight`, `value`, `expiry`, `serial`, `value_per_kg`). Triggers $O(N^2)$ worst case in deterministic, non-randomized Quicksort implementations.
-* **Case 47 (Best-Looking-Crate Trap | Story 6):** Capacity $W = 20$. Crate 1 ($w=11, v=55$, ratio $5.0$) traps greedy density into selecting it, yielding value $55$. Optimal 0/1 knapsack selects Crates 2 & 3 ($w=10+10=20$, value $48+48=96$). Greedy achieves $55/96 = \mathbf{57.29\% \le 60\%}$.
-* **Case 48 (Shortest-Looks-Cheapest Trap | Story 1):** Network with 1,600 locations and a 600-node linear chain ($> 500$ roads). Direct path to target 0 has 1 road (cost 66). Alternate path has 3 roads (cost 9). Unweighted BFS chooses the 1-road path, which is $\mathbf{7.33\times}$ more expensive than Dijkstra's cheapest route ($\ge 1.5\times$).
-* **Case 49 (Near-Miss Trap | Story 2):** 60,000-character log of repeated `'A'`s. Patterns have length-1 prefixes of all `'A'`s matching at $100\%$ of start positions, causing naive matchers to thrash in $O(N \cdot M)$ time before failing on the final symbol.
+### Algorithmic Recommendations
+1. **Always Replace Quadratic Queues & Naive Matchers in Production:** In Tier L/X (`A <= 2,957`, `N <= 60,000`), `Binary Max-Heap` runs **47x faster** than unsorted list scans (`5.31 ms` vs `249.31 ms`), and `KMP` runs **5x faster** on adversarial prefix logs.
+2. **Use Dynamic Programming Over Greedy for Discrete Resource Packing:** Greedy density loses up to `42.71%` cargo value in Case `66-47` and greedy EFT loses up to `176.6%` potential schedule value under clustered windows, whereas `O(N·W/g)` Knapsack and `O(M log M)` Interval DP guarantee exact optimality with sub-second latency.
+3. **Hybrid Exact/Local-Search Thresholds for NP-Hard Problems (Module H):**
+   - For **TSP**, exact Held-Karp (`n <= 12`) and Branch-and-Bound (`n <= 16`) guarantee proven optimality under 200 ms on Tiers S/M, while switching cleanly to `NN + 2-Opt` on Tier L/X (`n > 200`) cuts average tour length by `~15%` in under `40 ms`.
+   - For **Vertex Cover**, exact FPT branching (`n <= 40`) guarantees `cover_min`, while Degree-Greedy + Redundancy Pruning + 1-for-2 local swaps outperforms 2-Approximation edge matching by ~`45-50%` across all Tier L/X graphs.
+   - For **Subset Sum** (`target <= 2,000`) and **3-SAT** (`vars <= 38`), Python arbitrary-precision Bitset DP and DPLL with unit propagation solve **50 / 50** cases exactly in milliseconds.
 
 ---
 
-## 6. Cross-Case Variety Rules
-
-1. **Greedy Knapsack Failure:** In 6 Tier-S cases (Cases 0, 1, 2, 3, 4, 5), greedy value-per-kg is strictly suboptimal ($\ge 5$ required).
-2. **Fewest-Hop vs Cheapest-Cost Discrepancy:** In 6 Tier-S cases, every fewest-roads route costs strictly more than Dijkstra's cheapest path ($\ge 5$ required).
-3. **3-SAT Clause Density Distribution (26 M & L cases):**
-   * 6 cases have $M/N < 3.5$ ($\ge 5$ required).
-   * 10 cases have $3.5 \le M/N \le 4.8$ ($\ge 8$ required).
-   * 10 cases have $M/N > 4.8$ ($\ge 5$ required).
-4. **Case Uniqueness:** No two cases are identical in any module of size $\ge 8$.
+## 6. Known Limitations
+1. **Exact Optimality Cutoff on Large NP-Hard Instances (Tier L/X):** For `sites > 16` (up to 251 sites) and `sensor_nodes > 40` (up to 179 nodes), exact exponential search exceeds practical latency bounds; Module H transparently switches to `NN+2Opt` and `DegreeGreedy+Prune+Swap` heuristics (`exact=False`) rather than guaranteeing global optima.
+2. **Pseudo-Polynomial Space in 0/1 Knapsack:** While $\gcd$ scaling compresses Case `66-46` (`w=10`) by 10x (`~5 MB` peak), adversarial inputs with co-prime weights and massive capacities ($W > 10^6$) would exceed practical RAM unless rewritten with Hirschberg's divide-and-conquer `O(W)` reconstruction.
+3. **DPLL Branch Budget:** While DPLL solved all 50 generated 3-SAT instances (`vars <= 38`) well within `100,000` branches, random unsatisfiable instances near the `4.26` clause-to-variable phase transition at $N > 60$ would require CDCL conflict-clause learning.
+4. **Python Interpreter Constant Overhead:** Pure Python implementations of tight nested loops (`Matrix Chain O(n^3)` at `n=177` taking `~146 ms` and `Karatsuba` at `D=6400` taking `~156 ms`) carry interpreter loop overhead; porting hot loops to C/Cython would yield 20–50x raw speedup without changing asymptotic bounds.
+5. **Static Wave Independence Assumption:** Module B recomputes Dijkstra per cumulative closure wave independently assuming vehicles start each wave from HQ (`0`) rather than tracking continuous mid-route diversions across wave boundaries.
 
 ---
 
-## 7. Zero-Trust Validator & Negative Rejection Suite
+## 7. Author Contributions & Git History
 
-The validator independently parses raw files, reconstructs data structures, and checks rules V1 through V8:
-* **V1:** Schema, headers, 50 case IDs (`66-00` to `66-49`), tiers, scenarios.
-* **V2:** Sizes, numerical ranges, capacity ratios ($10\%\dots 70\%$).
-* **V3:** Consecutive IDs, valid road endpoints ($u < v$), target node validity.
-* **V4:** Graph connectivity before closures (BFS), wave disjointness and size limits.
-* **V5:** Pattern counts with overlaps, Levenshtein edit distance bounds, Tier-S exact claims.
-* **V6:** Planted TSP tour closed Manhattan length, planted sensor cover, 3-SAT assignment, subset sum target.
-* **V7:** Signatures for Scenarios 1–6 and cross-case variety rules 1–4.
-* **V8:** Adversarial conditions for Traps 46, 47, 48, and 49.
-
-### Rejection Testing (`validator/tests/`)
-10 intentionally broken workbooks verify negative rejection paths:
-1. `case_00_broken_1_V1_bad_sheet.xlsx`: Renamed `claims` sheet $\implies$ REJECTED (`V1`).
-2. `case_00_broken_2_V2_crate_weight.xlsx`: Crate weight $= 99$ kg $\implies$ REJECTED (`V2`).
-3. `case_00_broken_3_V3_dangling_target.xlsx`: Target $= 999$ $\implies$ REJECTED (`V3`).
-4. `case_00_broken_4_V4_disconnected_graph.xlsx`: Disconnected components $\implies$ REJECTED (`V4`).
-5. `case_00_broken_5_V5_wrong_claim.xlsx`: Corrupted `cargo_opt` $\implies$ REJECTED (`V5`).
-6. `case_20_broken_1_V2_bad_penalty.xlsx`: HQ penalty $= 99$ $\implies$ REJECTED (`V2`).
-7. `case_20_broken_2_V4_overlapping_waves.xlsx`: Duplicate closed road $\implies$ REJECTED (`V4`).
-8. `case_20_broken_3_V5_bad_pattern_count.xlsx`: Altered pattern count $\implies$ REJECTED (`V5`).
-9. `case_20_broken_4_V6_unsat_3sat.xlsx`: Unsatisfiable 3-SAT clause $\implies$ REJECTED (`V6`).
-10. `case_20_broken_5_V6_invalid_rations.xlsx`: Corrupted target sum $\implies$ REJECTED (`V6`).
+- **Irtaza Shahid (`24I-0104`, Section `AI-A`):** Validation layer (`src/validation.py`), Campaign Coordinator (`src/campaign.py`), Modules A, B, D, F (`mod_a_inventory.py`, `mod_b_routing.py`, `mod_d_queue.py`, `mod_f_network.py`), Phase 2 repository transition.
+- **Muhammad Harris (`24I-0020`, Section `AI-A`):** Data loader (`src/data_loader.py`), Modules C, E, G, H, I (`mod_c_scheduling.py`, `mod_e_radio.py`, `mod_g_chains.py`, `mod_h_hard.py`, `mod_i_nearest.py`), Test Suite (`tests/`), Benchmarking & Visualization (`src/run_experiments.py`), Final Report & Prediction Log.
 
 ---
 
-## 8. Work Division & Git History
-
-### Iteration 1 Responsibilities
-* **Member 1 (Irtaza Shahid - `24I-0104`, Section AI-A):** Core generator architecture (`main.py`, openpyxl serializer), Crates, Locations, Roads, Wave Closures, Traps 46 & 48, Validator checks V1, V2, V3, V4, V7, and Approach Note Parts 1 & 3.
-* **Member 2 (Muhammad Harris - `24I-0020`, Section AI-A):** Radio Log & Chunking, Patterns, Reports & Levenshtein mutation, Windows, Incidents, Sites, TSP Tour, Pipeline Dimensions, Drum Prices, Sensor Cover, 3-SAT, Rations, Exact Tier-S Solvers, Traps 47 & 49, Validator checks V5, V6, V8, Broken Test Suite, and Proposal Document.
-
-### Commit History (Alternating Multi-Author)
-```text
-ee34d5f - 24i-0104: chore: clean up repo by removing internal build scripts and updating .gitignore
-bdcff67 - 24i-0020: docs: add master README.md and update submission packager
-b1f8016 - 24i-0104: docs: add comprehensive approach.md covering Section 5 parts 1 to 4
-7335345 - 24i-0020: docs: add editable Word (.docx) version of approach note and setup tools
-81a9e8b - 24i-0104: chore: update repository.txt with official GitHub repository URL
-e9a77b1 - 24i-0104: build: add automated submission packager and finalize Phase 1 delivery
-6c00b90 - 24i-0020: docs: author two-page approach note and algorithm selection proposal
-709c150 - 24i-0104: data: generate verified master cases.xlsx dataset and validation report
-4e91599 - 24i-0020: test(validator): create 10 broken test cases for negative rejection audit
-6c31dec - 24i-0104: feat(validator): implement independent zero-trust validator engine with V1-V8 checks
-a66ede5 - 24i-0104: feat(generator): implement 50-case generator, scenario signatures and hostile traps
-340a412 - 24i-0020: feat(generator): implement exact combinatorial solvers and DP algorithms for Tier S claims
-b4e8106 - 24i-0104: chore: initialize LIFELINE Phase 1 project structure and metadata
-```
-
----
-
-## 9. Submission Deliverable
-
-Upload **`24I-0104-A_24I-0020-A.zip`** to Google Classroom (GCR).  
-Verify that course instructors (`Rida-Zubair`, `aymanirshad`, `mariamshaiq`) are invited as collaborators on your private GitHub repository:  
-[https://github.com/Techstop-creator/24I-0104-A_24I-0020-A/settings/access](https://github.com/Techstop-creator/24I-0104-A_24I-0020-A/settings/access).
+## 8. Academic Integrity & References
+All source code, benchmark measurements, comparison tables, plots, and prediction logs were generated deterministically from our own implementation on `cases.xlsx`. Classical textbook algorithms follow:
+1. Cormen, T. H., Leiserson, C. E., Rivest, R. L., & Stein, C. *Introduction to Algorithms* (4th ed., MIT Press, 2022) — Knapsack DP, Dijkstra, Kruskal DSU, Activity/Interval DP, KMP, Huffman, Matrix Chain & Rod Cutting DP, Closest Pair D&C.
+2. Kleinberg, J., & Tardos, E. *Algorithm Design* (Pearson, 2006) — Weighted Interval Scheduling DP, Karatsuba Divide-and-Conquer, NP-Completeness & 2-Opt/FPT Vertex Cover.
+3. Davis, M., Logemann, G., & Loveland, D. *A Machine Program for Theorem-Proving* (CACM, 1962) — DPLL SAT procedure.
