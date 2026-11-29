@@ -1,0 +1,50 @@
+================================================================================
+LIFELINE RELIEF-COMMAND SAMPLE OUTPUT — CASE 66-00
+Tier: S | Scenario 1: Delta Flood
+================================================================================
+
+[Module A - Relief Inventory] Capacity=20 kg
+  DP Optimal : Value=96, Weight=20, Crates=[2, 3]
+  Greedy Base: Value=55, Weight=11
+
+[Module B - Route Planning] Targets=[1, 11, 6]
+  Target 1: Dijkstra cost=8 (hops=2, path=[0, 2, 1]) | BFS cost=66 (hops=1)
+  Target 11: Dijkstra cost=32 (hops=3, path=[0, 2, 6, 11]) | BFS cost=139 (hops=3)
+  Target 6: Dijkstra cost=19 (hops=2, path=[0, 2, 6]) | BFS cost=19 (hops=2)
+  Reachable locations: Base=12 -> After all waves=10
+    After Wave 1: reachable=11, cut_targets=[]
+    After Wave 2: reachable=11, cut_targets=[]
+    After Wave 3: reachable=10, cut_targets=[]
+
+[Module C - Rescue Scheduling]
+  Weighted DP: max_value=612, count=9, selected_sample=[1, 2, 3, 4, 5, 7, 8, 9, 12]
+  Greedy EFT : count=9, total_value=577
+
+[Module D - Emergency Priority Queue]
+  Released=31, MaxWait=24, WeightedWait=534, ChecksumMatch=checksum_match=True
+  First 5 dispatches (tick, alarm_id, arr_tick, priority): [(0, 1, 0, 4), (2, 4, 2, 7), (3, 2, 2, 6), (4, 5, 4, 10), (5, 8, 4, 9)]
+
+[Module E - Radio Logs]
+  Pattern counts (KMP == Naive): [1, 1, 1, 1, 1, 0]
+  Edit distance: DP=4 (bound=5) vs Greedy=17
+  Edit script sample: [('KEEP', 'P'), ('KEEP', '2'), ('KEEP', 'H'), ('KEEP', '2'), ('KEEP', '6'), ('KEEP', 'B'), ('SUB', '5', '9'), ('KEEP', '0'), ('KEEP', 'U'), ('KEEP', 'L')]
+  Huffman bits=1242 (5.17 bpc) vs Fixed 6-bit=1440
+
+[Module F - Backbone Cable Network]
+  Kruskal MST: cost=193 (11 edges) | Post-waves cost=187 (3 comps)
+  BFS Tree   : cost=308
+
+[Module G - Pipeline Chains & Drum Cuts]
+  Matrix Chain: DP min_ops=378664 vs Sequential=497754
+  Parenthesization preview: ((M1 * (M2 * (M3 * (M4 * M5)))) * ((M6 * M7) * M8))
+  Drum Cutting: DP max_rev=63 (cuts sample=[1, 1, 1, 1, 1, 1, 1]) vs Greedy=63
+
+[Module H - Hard Planning Questions]
+  3-SAT   : DPLL SAT=True (1 branches) vs RandomWalk=19/19
+  Rations : BitsetDP found=True (sum=515/515) vs Greedy=False (489)
+  TSP Tour: HeldKarp-DP len=2888 vs NN=2982
+  Vertex Cover: FPT-BranchAndBound k=2 vs 2-Approx k=4
+
+[Module I - Nearest Sites & Serial Checksums]
+  Closest pair=(3, 4), min_sq_dist=9333
+  Checksum digits: A=40, B=40, Prod=80 digits (prefix=127515084087705658516476...), ExactMatch=True

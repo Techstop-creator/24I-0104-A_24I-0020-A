@@ -1,0 +1,204 @@
+================================================================================
+LIFELINE RELIEF-COMMAND SAMPLE OUTPUT — CASE 66-46
+Tier: X | Scenario 5: Landslide Corridor
+================================================================================
+
+[Module A - Relief Inventory] Capacity=6154 kg
+  DP Optimal : Value=50572, Weight=6150, Crates=[978, 979, 980, 981, 982, 983, 984, 985, 986, 987, 996, 997, 998, 999, 1000]...
+  Greedy Base: Value=50572, Weight=6150
+
+[Module B - Route Planning] Targets=[558, 128, 603]
+  Target 558: Dijkstra cost=117 (hops=7, path=[0, 36, 476, 192, 146, 270, 16, 558]) | BFS cost=127 (hops=6)
+  Target 128: Dijkstra cost=77 (hops=4, path=[0, 23, 306, 381, 128]) | BFS cost=77 (hops=4)
+  Target 603: Dijkstra cost=55 (hops=3, path=[0, 23, 573, 603]) | BFS cost=55 (hops=3)
+  Reachable locations: Base=614 -> After all waves=200
+    After Wave 1: reachable=582, cut_targets=[]
+    After Wave 2: reachable=575, cut_targets=[]
+    After Wave 3: reachable=569, cut_targets=[]
+    After Wave 4: reachable=402, cut_targets=[128, 603]
+    After Wave 5: reachable=200, cut_targets=[128, 603]
+
+[Module C - Rescue Scheduling]
+  Weighted DP: max_value=3670, count=44, selected_sample=[6, 85, 121, 122, 128, 152, 156, 178, 194, 214, 245, 268]
+  Greedy EFT : count=51, total_value=2827
+
+[Module D - Emergency Priority Queue]
+  Released=2593, MaxWait=2335, WeightedWait=2289914, ChecksumMatch=checksum_match=True
+  First 5 dispatches (tick, alarm_id, arr_tick, priority): [(0, 2, 0, 2), (1, 6, 1, 10), (2, 9, 2, 9), (3, 5, 1, 8), (4, 4, 1, 6)]
+
+[Module E - Radio Logs]
+  Pattern counts (KMP == Naive): [19, 1, 1, 1, 1, 0]
+  Edit distance: DP=52 (bound=57) vs Greedy=245
+  Edit script sample: [('KEEP', 'J'), ('KEEP', '6'), ('KEEP', 'P'), ('SUB', 'Q', 'X'), ('KEEP', 'N'), ('KEEP', '1'), ('KEEP', 'B'), ('SUB', 'S', 'I'), ('KEEP', 'G'), ('KEEP', '2')]
+  Huffman bits=120058 (5.30 bpc) vs Fixed 6-bit=135816
+
+[Module F - Backbone Cable Network]
+  Kruskal MST: cost=16117 (613 edges) | Post-waves cost=13612 (226 comps)
+  BFS Tree   : cost=20949
+
+[Module G - Pipeline Chains & Drum Cuts]
+  Matrix Chain: DP min_ops=895450 vs Sequential=9355353
+  Parenthesization preview: ((M1 * (M2 * (M3 * (M4 * (M5 * (M6 * (M7 * (M8 * (M9 * (M10 * (M11 * (M12 * (M13 * (M14 * ...
+  Drum Cutting: DP max_rev=7440 (cuts sample=[1, 1, 3, 3, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]) vs Greedy=7440
+
+[Module H - Hard Planning Questions]
+  3-SAT   : DPLL SAT=True (7 branches) vs RandomWalk=143/143
+  Rations : BitsetDP found=True (sum=1114/1114) vs Greedy=True (1114)
+  TSP Tour: NN+2Opt len=15240 vs NN=16728
+  Vertex Cover: DegreeGreedy+Prune k=71 vs 2-Approx k=126
+
+[Module I - Nearest Sites & Serial Checksums]
+  Closest pair=(105, 157), min_sq_dist=18
+  Checksum digits: A=6400, B=6400, Prod=12799 digits (prefix=324796851674578361454305...), ExactMatch=True
+
+================================================================================
+LIFELINE RELIEF-COMMAND SAMPLE OUTPUT — CASE 66-47
+Tier: X | Scenario 6: Outbreak Camp
+================================================================================
+
+[Module A - Relief Inventory] Capacity=20 kg
+  DP Optimal : Value=96, Weight=20, Crates=[2, 3]
+  Greedy Base: Value=55, Weight=11
+
+[Module B - Route Planning] Targets=[445, 410, 408]
+  Target 445: Dijkstra cost=145 (hops=9, path=[0, 201, 98, 337, 406, 218, 438, 229, 345, 445]) | BFS cost=199 (hops=8)
+  Target 410: Dijkstra cost=122 (hops=9, path=[0, 201, 98, 337, 406, 218, 438, 229, 345, 410]) | BFS cost=164 (hops=8)
+  Target 408: Dijkstra cost=219 (hops=9, path=[0, 201, 254, 259, 375, 123, 72, 327, 306, 408]) | BFS cost=219 (hops=9)
+  Reachable locations: Base=523 -> After all waves=300
+    After Wave 1: reachable=446, cut_targets=[]
+    After Wave 2: reachable=300, cut_targets=[410]
+
+[Module C - Rescue Scheduling]
+  Weighted DP: max_value=4027, count=49, selected_sample=[7, 16, 105, 107, 145, 154, 170, 179, 244, 271, 273, 385]
+  Greedy EFT : count=52, total_value=3025
+
+[Module D - Emergency Priority Queue]
+  Released=2957, MaxWait=2663, WeightedWait=3117210, ChecksumMatch=checksum_match=True
+  First 5 dispatches (tick, alarm_id, arr_tick, priority): [(0, 1, 0, 1), (2, 2, 2, 2), (3, 4, 3, 6), (4, 3, 3, 4), (5, 6, 5, 10)]
+
+[Module E - Radio Logs]
+  Pattern counts (KMP == Naive): [21, 1, 1, 1, 1, 0]
+  Edit distance: DP=51 (bound=52) vs Greedy=279
+  Edit script sample: [('KEEP', 'A'), ('KEEP', 'M'), ('KEEP', 'B'), ('KEEP', 'V'), ('DEL', 'J'), ('KEEP', 'T'), ('KEEP', 'A'), ('KEEP', 'M'), ('KEEP', 'J'), ('SUB', 'B', 'I')]
+  Huffman bits=132745 (5.30 bpc) vs Fixed 6-bit=150168
+
+[Module F - Backbone Cable Network]
+  Kruskal MST: cost=15110 (522 edges) | Post-waves cost=12978 (110 comps)
+  BFS Tree   : cost=16706
+
+[Module G - Pipeline Chains & Drum Cuts]
+  Matrix Chain: DP min_ops=868152 vs Sequential=3895848
+  Parenthesization preview: ((M1 * (M2 * (M3 * (M4 * (M5 * (M6 * (M7 * (M8 * (M9 * (M10 * (M11 * (M12 * (M13 * (M14 * ...
+  Drum Cutting: DP max_rev=7324 (cuts sample=[1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]) vs Greedy=7324
+
+[Module H - Hard Planning Questions]
+  3-SAT   : DPLL SAT=True (5 branches) vs RandomWalk=144/144
+  Rations : BitsetDP found=True (sum=1136/1136) vs Greedy=False (1130)
+  TSP Tour: NN+2Opt len=15834 vs NN=18056
+  Vertex Cover: DegreeGreedy+Prune k=34 vs 2-Approx k=66
+
+[Module I - Nearest Sites & Serial Checksums]
+  Closest pair=(69, 187), min_sq_dist=5
+  Checksum digits: A=48, B=48, Prod=95 digits (prefix=152415780673605845144111...), ExactMatch=True
+
+================================================================================
+LIFELINE RELIEF-COMMAND SAMPLE OUTPUT — CASE 66-48
+Tier: X | Scenario 1: Delta Flood
+================================================================================
+
+[Module A - Relief Inventory] Capacity=2854 kg
+  DP Optimal : Value=24540, Weight=2854, Crates=[1, 2, 3, 4, 8, 9, 10, 13, 17, 18, 19, 21, 22, 26, 28]...
+  Greedy Base: Value=24536, Weight=2853
+
+[Module B - Route Planning] Targets=[1, 2, 3]
+  Target 1: Dijkstra cost=9 (hops=3, path=[0, 2, 3, 1]) | BFS cost=66 (hops=1)
+  Target 2: Dijkstra cost=1 (hops=1, path=[0, 2]) | BFS cost=1 (hops=1)
+  Target 3: Dijkstra cost=2 (hops=2, path=[0, 2, 3]) | BFS cost=67 (hops=2)
+  Reachable locations: Base=1600 -> After all waves=924
+    After Wave 1: reachable=929, cut_targets=[]
+    After Wave 2: reachable=924, cut_targets=[]
+
+[Module C - Rescue Scheduling]
+  Weighted DP: max_value=3929, count=50, selected_sample=[23, 51, 56, 133, 198, 206, 222, 234, 243, 259, 279, 293]
+  Greedy EFT : count=54, total_value=2949
+
+[Module D - Emergency Priority Queue]
+  Released=2158, MaxWait=1934, WeightedWait=1761443, ChecksumMatch=checksum_match=True
+  First 5 dispatches (tick, alarm_id, arr_tick, priority): [(0, 4, 0, 6), (1, 5, 1, 8), (2, 6, 2, 10), (3, 8, 3, 10), (4, 7, 3, 9)]
+
+[Module E - Radio Logs]
+  Pattern counts (KMP == Naive): [27, 1, 1, 1, 1, 0]
+  Edit distance: DP=37 (bound=38) vs Greedy=136
+  Edit script sample: [('SUB', '-', 'A'), ('KEEP', 'K'), ('DEL', 'M'), ('KEEP', 'L'), ('KEEP', 'A'), ('KEEP', '-'), ('KEEP', 'G'), ('KEEP', 'B'), ('INS', '2'), ('KEEP', '9')]
+  Huffman bits=155778 (5.30 bpc) vs Fixed 6-bit=176220
+
+[Module F - Backbone Cable Network]
+  Kruskal MST: cost=40715 (1599 edges) | Post-waves cost=37559 (130 comps)
+  BFS Tree   : cost=40795
+
+[Module G - Pipeline Chains & Drum Cuts]
+  Matrix Chain: DP min_ops=595622 vs Sequential=10571868
+  Parenthesization preview: ((M1 * (M2 * (M3 * (M4 * (M5 * (M6 * (M7 * (M8 * (M9 * (M10 * (M11 * (M12 * (M13 * M14))))...
+  Drum Cutting: DP max_rev=8492 (cuts sample=[3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]) vs Greedy=8492
+
+[Module H - Hard Planning Questions]
+  3-SAT   : DPLL SAT=True (7 branches) vs RandomWalk=135/135
+  Rations : BitsetDP found=True (sum=1614/1614) vs Greedy=True (1614)
+  TSP Tour: NN+2Opt len=15138 vs NN=18278
+  Vertex Cover: DegreeGreedy+Prune k=31 vs 2-Approx k=62
+
+[Module I - Nearest Sites & Serial Checksums]
+  Closest pair=(10, 107), min_sq_dist=5
+  Checksum digits: A=2464, B=2472, Prod=4935 digits (prefix=786339398680563500231339...), ExactMatch=True
+
+================================================================================
+LIFELINE RELIEF-COMMAND SAMPLE OUTPUT — CASE 66-49
+Tier: X | Scenario 2: Mountain Earthquake
+================================================================================
+
+[Module A - Relief Inventory] Capacity=2453 kg
+  DP Optimal : Value=20458, Weight=2453, Crates=[2, 3, 4, 5, 6, 9, 10, 11, 12, 14, 16, 18, 21, 22, 23]...
+  Greedy Base: Value=20454, Weight=2452
+
+[Module B - Route Planning] Targets=[232, 548, 499]
+  Target 232: Dijkstra cost=134 (hops=5, path=[0, 458, 64, 281, 282, 232]) | BFS cost=134 (hops=5)
+  Target 548: Dijkstra cost=171 (hops=9, path=[0, 252, 503, 382, 436, 134, 401, 142, 442, 548]) | BFS cost=177 (hops=9)
+  Target 499: Dijkstra cost=172 (hops=8, path=[0, 252, 503, 382, 436, 508, 557, 138, 499]) | BFS cost=178 (hops=8)
+  Reachable locations: Base=562 -> After all waves=11
+    After Wave 1: reachable=385, cut_targets=[]
+    After Wave 2: reachable=12, cut_targets=[232, 548, 499]
+    After Wave 3: reachable=11, cut_targets=[232, 548, 499]
+
+[Module C - Rescue Scheduling]
+  Weighted DP: max_value=3372, count=45, selected_sample=[4, 52, 56, 93, 100, 114, 179, 210, 211, 220, 243, 280]
+  Greedy EFT : count=50, total_value=1878
+
+[Module D - Emergency Priority Queue]
+  Released=2891, MaxWait=2616, WeightedWait=2714130, ChecksumMatch=checksum_match=True
+  First 5 dispatches (tick, alarm_id, arr_tick, priority): [(0, 1, 0, 1), (1, 3, 1, 4), (2, 4, 2, 6), (3, 5, 3, 8), (4, 6, 4, 10)]
+
+[Module E - Radio Logs]
+  Pattern counts (KMP == Naive): [0, 0, 0, 0, 59981, 59961]
+  Edit distance: DP=43 (bound=48) vs Greedy=244
+  Edit script sample: [('DEL', 'E'), ('KEEP', 'U'), ('KEEP', 'E'), ('KEEP', 'V'), ('SUB', '7', 'D'), ('KEEP', 'N'), ('KEEP', 'V'), ('KEEP', 'G'), ('KEEP', 'F'), ('KEEP', 'B')]
+  Huffman bits=60000 (1.00 bpc) vs Fixed 6-bit=360000
+
+[Module F - Backbone Cable Network]
+  Kruskal MST: cost=15966 (561 edges) | Post-waves cost=10593 (215 comps)
+  BFS Tree   : cost=17561
+
+[Module G - Pipeline Chains & Drum Cuts]
+  Matrix Chain: DP min_ops=438322 vs Sequential=6095068
+  Parenthesization preview: ((M1 * (M2 * (M3 * (M4 * (M5 * (M6 * (M7 * (M8 * (M9 * M10))))))))) * (((M11 * M12) * ((((...
+  Drum Cutting: DP max_rev=7846 (cuts sample=[3, 3, 3, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15]) vs Greedy=7846
+
+[Module H - Hard Planning Questions]
+  3-SAT   : DPLL SAT=True (6 branches) vs RandomWalk=108/108
+  Rations : BitsetDP found=True (sum=219/219) vs Greedy=False (216)
+  TSP Tour: NN+2Opt len=15084 vs NN=17906
+  Vertex Cover: DegreeGreedy+Prune k=22 vs 2-Approx k=44
+
+[Module I - Nearest Sites & Serial Checksums]
+  Closest pair=(76, 135), min_sq_dist=1
+  Checksum digits: A=2080, B=2088, Prod=4168 digits (prefix=183266751269219387356643...), ExactMatch=True
+

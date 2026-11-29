@@ -1,0 +1,451 @@
+case_id,case_no,tier,scenario,scenario_name,module,module_name,primary_time_ms,baseline_time_ms,speedup,primary_mem_kb,baseline_mem_kb,primary_score,baseline_score,metric_label,advantage,claim_ok,detail
+66-00,0,S,1,Delta Flood,A,Relief Inventory,0.043,0.0107,0.249,1.41,0.34,96,55,value,baseline_gap=42.71%,True,cap=20 wt=20/11 crates=2
+66-00,0,S,1,Delta Flood,B,Route Planning,0.131,0.0409,0.312,5.36,4.38,59,224,target_cost_sum,bfs_ratio=3.797x,,reach=12->10 cut=False
+66-00,0,S,1,Delta Flood,C,Rescue Scheduling,0.0228,0.0073,0.32,1.16,0.33,612,577,window_value,dp_gain=+6.07%,True,dp_cnt=9 max_cnt=9 eft_cnt=9
+66-00,0,S,1,Delta Flood,D,Emergency Queue,0.0454,0.0849,1.87,0.84,0.98,534,534,weighted_wait,checksum_match=True,,released=31 max_wait=24 last_t=31
+66-00,0,S,1,Delta Flood,E,Radio Logs,0.4136,0.2215,0.536,6.76,0.62,1242,1440,encoded_bits,huff_save=13.75%,True,matches=5 ed=4<=5 (greedy=17)
+66-00,0,S,1,Delta Flood,F,Network Planning,0.0537,0.0292,0.544,2.41,3.42,193,308,cable_cost,mst_save=37.34%,,edges=11 post_wave_comp=3
+66-00,0,S,1,Delta Flood,G,Chains & Cuts,0.0495,0.0126,0.255,3.47,0.71,378664,497754,matrix_ops,mat_save=23.93% drum=63/63,True,drum_dp=63 drum_greedy=63
+66-00,0,S,1,Delta Flood,H,Hard Planning,0.1782,0.0954,0.535,5.56,3.49,2890,2986,tsp_plus_vc,sat=True/True rat=True/False tsp=2888/2982 vc=2/4,True,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-00,0,S,1,Delta Flood,I,Nearest & Checksums,0.0853,0.0559,0.655,2.95,2.95,9333,9333,min_sq_dist,exact_match=True,True,"pair=(3, 4) prod_digits=80"
+66-01,1,S,2,Mountain Earthquake,A,Relief Inventory,0.0194,0.0208,1.072,1.41,0.34,96,55,value,baseline_gap=42.71%,True,cap=20 wt=20/11 crates=2
+66-01,1,S,2,Mountain Earthquake,B,Route Planning,0.0894,0.0284,0.318,5.73,4.31,71,129,target_cost_sum,bfs_ratio=1.817x,,reach=12->9 cut=True
+66-01,1,S,2,Mountain Earthquake,C,Rescue Scheduling,0.0202,0.0062,0.307,1.09,0.34,383,355,window_value,dp_gain=+7.89%,True,dp_cnt=8 max_cnt=8 eft_cnt=8
+66-01,1,S,2,Mountain Earthquake,D,Emergency Queue,0.0182,0.027,1.484,0.62,0.65,305,305,weighted_wait,checksum_match=True,,released=13 max_wait=8 last_t=13
+66-01,1,S,2,Mountain Earthquake,E,Radio Logs,0.3135,0.3602,1.149,4.88,0.62,1732,1998,encoded_bits,huff_save=13.31%,True,matches=6 ed=4<=8 (greedy=16)
+66-01,1,S,2,Mountain Earthquake,F,Network Planning,0.0432,0.0255,0.59,1.91,3.36,261,379,cable_cost,mst_save=31.13%,,edges=11 post_wave_comp=4
+66-01,1,S,2,Mountain Earthquake,G,Chains & Cuts,0.0331,0.0117,0.353,2.74,0.77,1975306,2582000,matrix_ops,mat_save=23.5% drum=72/72,True,drum_dp=72 drum_greedy=72
+66-01,1,S,2,Mountain Earthquake,H,Hard Planning,0.3445,0.095,0.276,19.72,3.55,2596,2598,tsp_plus_vc,sat=True/True rat=True/False tsp=2594/2594 vc=2/4,True,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-01,1,S,2,Mountain Earthquake,I,Nearest & Checksums,0.0726,0.0568,0.782,2.97,2.97,6890,6890,min_sq_dist,exact_match=True,True,"pair=(4, 6) prod_digits=80"
+66-02,2,S,3,Coastal Cyclone,A,Relief Inventory,0.0207,0.0069,0.333,1.41,0.34,96,55,value,baseline_gap=42.71%,True,cap=20 wt=20/11 crates=2
+66-02,2,S,3,Coastal Cyclone,B,Route Planning,0.0809,0.0231,0.286,6.16,3.34,131,229,target_cost_sum,bfs_ratio=1.748x,,reach=8->3 cut=True
+66-02,2,S,3,Coastal Cyclone,C,Rescue Scheduling,0.0131,0.0037,0.282,0.66,0.29,186,186,window_value,dp_gain=+0.0%,True,dp_cnt=3 max_cnt=3 eft_cnt=3
+66-02,2,S,3,Coastal Cyclone,D,Emergency Queue,0.033,0.069,2.091,0.84,0.88,673,673,weighted_wait,checksum_match=True,,released=28 max_wait=24 last_t=27
+66-02,2,S,3,Coastal Cyclone,E,Radio Logs,0.3437,0.3367,0.98,5.98,0.62,1789,2124,encoded_bits,huff_save=15.77%,True,matches=6 ed=3<=4 (greedy=10)
+66-02,2,S,3,Coastal Cyclone,F,Network Planning,0.0372,0.0222,0.597,1.37,2.82,149,219,cable_cost,mst_save=31.96%,,edges=7 post_wave_comp=2
+66-02,2,S,3,Coastal Cyclone,G,Chains & Cuts,0.0251,0.0142,0.566,1.27,0.83,41279,41279,matrix_ops,mat_save=0.0% drum=71/71,True,drum_dp=71 drum_greedy=71
+66-02,2,S,3,Coastal Cyclone,H,Hard Planning,0.4096,0.0943,0.23,19.38,3.49,3048,3052,tsp_plus_vc,sat=True/True rat=True/False tsp=3046/3048 vc=2/4,True,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-02,2,S,3,Coastal Cyclone,I,Nearest & Checksums,0.074,0.0575,0.777,2.97,2.97,8125,8125,min_sq_dist,exact_match=True,True,"pair=(5, 6) prod_digits=80"
+66-03,3,S,4,Urban Flash Flood,A,Relief Inventory,0.0208,0.0069,0.332,1.41,0.34,96,55,value,baseline_gap=42.71%,True,cap=20 wt=20/11 crates=2
+66-03,3,S,4,Urban Flash Flood,B,Route Planning,0.1696,0.0338,0.199,9.98,4.4,70,188,target_cost_sum,bfs_ratio=2.686x,,reach=11->7 cut=True
+66-03,3,S,4,Urban Flash Flood,C,Rescue Scheduling,0.0194,0.006,0.309,1.16,0.35,327,233,window_value,dp_gain=+40.34%,True,dp_cnt=5 max_cnt=6 eft_cnt=6
+66-03,3,S,4,Urban Flash Flood,D,Emergency Queue,0.0361,0.0744,2.061,0.84,0.9,488,488,weighted_wait,checksum_match=True,,released=32 max_wait=24 last_t=31
+66-03,3,S,4,Urban Flash Flood,E,Radio Logs,0.2945,0.2669,0.906,5.26,0.62,1527,1782,encoded_bits,huff_save=14.31%,True,matches=7 ed=4<=4 (greedy=18)
+66-03,3,S,4,Urban Flash Flood,F,Network Planning,0.04,0.0274,0.685,2.22,3.45,218,343,cable_cost,mst_save=36.44%,,edges=10 post_wave_comp=4
+66-03,3,S,4,Urban Flash Flood,G,Chains & Cuts,0.027,0.012,0.444,1.59,0.77,124812,227630,matrix_ops,mat_save=45.17% drum=93/93,True,drum_dp=93 drum_greedy=93
+66-03,3,S,4,Urban Flash Flood,H,Hard Planning,0.3696,0.1135,0.307,19.77,3.88,2811,2946,tsp_plus_vc,sat=True/True rat=True/False tsp=2808/2940 vc=3/6,True,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-03,3,S,4,Urban Flash Flood,I,Nearest & Checksums,0.0852,0.0622,0.73,3.03,3.03,24625,24625,min_sq_dist,exact_match=True,True,"pair=(0, 3) prod_digits=80"
+66-04,4,S,5,Landslide Corridor,A,Relief Inventory,0.0209,0.0076,0.364,1.41,0.34,96,55,value,baseline_gap=42.71%,True,cap=20 wt=20/11 crates=2
+66-04,4,S,5,Landslide Corridor,B,Route Planning,0.0881,0.0217,0.246,8.35,3.38,79,79,target_cost_sum,bfs_ratio=1.0x,,reach=9->1 cut=True
+66-04,4,S,5,Landslide Corridor,C,Rescue Scheduling,0.0139,0.0044,0.317,0.75,0.29,362,299,window_value,dp_gain=+21.07%,True,dp_cnt=7 max_cnt=7 eft_cnt=7
+66-04,4,S,5,Landslide Corridor,D,Emergency Queue,0.0265,0.0406,1.532,0.69,0.73,191,191,weighted_wait,checksum_match=True,,released=21 max_wait=15 last_t=22
+66-04,4,S,5,Landslide Corridor,E,Radio Logs,0.3309,0.3884,1.174,4.96,0.62,2198,2532,encoded_bits,huff_save=13.19%,True,matches=5 ed=3<=5 (greedy=15)
+66-04,4,S,5,Landslide Corridor,F,Network Planning,0.0234,0.0146,0.624,1.74,2.84,202,202,cable_cost,mst_save=0.0%,,edges=8 post_wave_comp=7
+66-04,4,S,5,Landslide Corridor,G,Chains & Cuts,0.0244,0.0105,0.43,1.67,0.77,557906,1055210,matrix_ops,mat_save=47.13% drum=141/141,True,drum_dp=141 drum_greedy=141
+66-04,4,S,5,Landslide Corridor,H,Hard Planning,0.3148,0.1691,0.537,11.02,3.62,3136,3164,tsp_plus_vc,sat=True/True rat=True/False tsp=3132/3158 vc=4/6,True,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-04,4,S,5,Landslide Corridor,I,Nearest & Checksums,0.0647,0.0538,0.832,3.03,3.03,5794,5794,min_sq_dist,exact_match=True,True,"pair=(2, 5) prod_digits=80"
+66-05,5,S,6,Outbreak Camp,A,Relief Inventory,0.0258,0.0119,0.461,1.41,0.34,96,55,value,baseline_gap=42.71%,True,cap=20 wt=20/11 crates=2
+66-05,5,S,6,Outbreak Camp,B,Route Planning,0.1117,0.0283,0.253,7.45,3.37,62,191,target_cost_sum,bfs_ratio=3.081x,,reach=8->4 cut=True
+66-05,5,S,6,Outbreak Camp,C,Rescue Scheduling,0.0363,0.0053,0.146,0.87,0.3,353,322,window_value,dp_gain=+9.63%,True,dp_cnt=6 max_cnt=6 eft_cnt=6
+66-05,5,S,6,Outbreak Camp,D,Emergency Queue,0.0418,0.072,1.722,0.72,0.76,317,317,weighted_wait,checksum_match=True,,released=17 max_wait=14 last_t=16
+66-05,5,S,6,Outbreak Camp,E,Radio Logs,0.4813,0.3531,0.734,4.22,0.62,1676,2250,encoded_bits,huff_save=25.51%,True,matches=5 ed=2<=2 (greedy=20)
+66-05,5,S,6,Outbreak Camp,F,Network Planning,0.0288,0.02,0.694,1.7,2.84,160,242,cable_cost,mst_save=33.88%,,edges=7 post_wave_comp=5
+66-05,5,S,6,Outbreak Camp,G,Chains & Cuts,0.0232,0.0117,0.504,1.27,0.83,522288,672462,matrix_ops,mat_save=22.33% drum=83/83,True,drum_dp=83 drum_greedy=83
+66-05,5,S,6,Outbreak Camp,H,Hard Planning,0.2227,0.1562,0.701,9.65,3.55,2207,2228,tsp_plus_vc,sat=True/True rat=True/False tsp=2202/2218 vc=5/10,True,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-05,5,S,6,Outbreak Camp,I,Nearest & Checksums,0.0678,0.0538,0.794,2.95,2.95,2845,2845,min_sq_dist,exact_match=True,True,"pair=(1, 4) prod_digits=80"
+66-06,6,S,1,Delta Flood,A,Relief Inventory,0.0953,0.0126,0.132,4.52,0.38,589,589,value,baseline_gap=0.0%,True,cap=63 wt=63/63 crates=10
+66-06,6,S,1,Delta Flood,B,Route Planning,0.0857,0.024,0.28,6.51,3.36,121,125,target_cost_sum,bfs_ratio=1.033x,,reach=9->1 cut=True
+66-06,6,S,1,Delta Flood,C,Rescue Scheduling,0.014,0.0038,0.271,0.69,0.29,296,107,window_value,dp_gain=+176.64%,True,dp_cnt=4 max_cnt=4 eft_cnt=4
+66-06,6,S,1,Delta Flood,D,Emergency Queue,0.0343,0.0716,2.087,0.84,0.9,665,665,weighted_wait,checksum_match=True,,released=29 max_wait=25 last_t=28
+66-06,6,S,1,Delta Flood,E,Radio Logs,0.3262,0.4613,1.414,4.34,0.62,2266,2604,encoded_bits,huff_save=12.98%,True,matches=5 ed=3<=7 (greedy=3)
+66-06,6,S,1,Delta Flood,F,Network Planning,0.0348,0.0215,0.618,1.7,2.85,173,205,cable_cost,mst_save=15.61%,,edges=8 post_wave_comp=5
+66-06,6,S,1,Delta Flood,G,Chains & Cuts,0.031,0.01,0.323,1.66,0.77,125395,950406,matrix_ops,mat_save=86.81% drum=90/90,True,drum_dp=90 drum_greedy=90
+66-06,6,S,1,Delta Flood,H,Hard Planning,0.2406,0.1029,0.428,8.3,3.55,2248,2250,tsp_plus_vc,sat=True/True rat=True/False tsp=2246/2246 vc=2/4,True,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-06,6,S,1,Delta Flood,I,Nearest & Checksums,0.1411,0.095,0.673,6.87,4.46,9677,9677,min_sq_dist,exact_match=True,True,"pair=(1, 3) prod_digits=128"
+66-07,7,S,2,Mountain Earthquake,A,Relief Inventory,0.0822,0.0127,0.155,4.33,0.4,531,518,value,baseline_gap=2.45%,True,cap=57 wt=57/55 crates=7
+66-07,7,S,2,Mountain Earthquake,B,Route Planning,0.0675,0.0225,0.333,5.32,3.33,56,81,target_cost_sum,bfs_ratio=1.446x,,reach=8->7 cut=True
+66-07,7,S,2,Mountain Earthquake,C,Rescue Scheduling,0.0196,0.0066,0.337,1.33,0.34,652,618,window_value,dp_gain=+5.5%,True,dp_cnt=10 max_cnt=11 eft_cnt=11
+66-07,7,S,2,Mountain Earthquake,D,Emergency Queue,0.0257,0.0412,1.603,0.75,0.77,469,469,weighted_wait,checksum_match=True,,released=21 max_wait=14 last_t=22
+66-07,7,S,2,Mountain Earthquake,E,Radio Logs,0.2498,0.2101,0.841,4.31,0.62,1232,1446,encoded_bits,huff_save=14.8%,True,matches=5 ed=3<=4 (greedy=10)
+66-07,7,S,2,Mountain Earthquake,F,Network Planning,0.0357,0.0225,0.63,1.23,2.82,173,218,cable_cost,mst_save=20.64%,,edges=7 post_wave_comp=2
+66-07,7,S,2,Mountain Earthquake,G,Chains & Cuts,0.0452,0.0188,0.416,3.5,0.77,68802,130119,matrix_ops,mat_save=47.12% drum=69/69,True,drum_dp=69 drum_greedy=69
+66-07,7,S,2,Mountain Earthquake,H,Hard Planning,0.7191,0.0856,0.119,43.52,3.68,4097,4098,tsp_plus_vc,sat=True/True rat=True/False tsp=4094/4094 vc=3/4,True,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-07,7,S,2,Mountain Earthquake,I,Nearest & Checksums,0.1483,0.1033,0.697,7.26,4.82,34576,34576,min_sq_dist,exact_match=True,True,"pair=(5, 7) prod_digits=136"
+66-08,8,S,3,Coastal Cyclone,A,Relief Inventory,0.021,0.007,0.333,1.16,0.32,192,173,value,baseline_gap=9.9%,True,cap=19 wt=18/14 crates=3
+66-08,8,S,3,Coastal Cyclone,B,Route Planning,0.1017,0.0231,0.227,7.57,3.36,67,67,target_cost_sum,bfs_ratio=1.0x,,reach=8->5 cut=True
+66-08,8,S,3,Coastal Cyclone,C,Rescue Scheduling,0.0162,0.0045,0.278,0.88,0.32,162,135,window_value,dp_gain=+20.0%,True,dp_cnt=3 max_cnt=3 eft_cnt=3
+66-08,8,S,3,Coastal Cyclone,D,Emergency Queue,0.0202,0.0296,1.465,0.56,0.62,126,126,weighted_wait,checksum_match=True,,released=15 max_wait=13 last_t=14
+66-08,8,S,3,Coastal Cyclone,E,Radio Logs,0.2655,0.2266,0.853,3.93,0.62,1173,1398,encoded_bits,huff_save=16.09%,True,matches=6 ed=2<=2 (greedy=9)
+66-08,8,S,3,Coastal Cyclone,F,Network Planning,0.0349,0.0228,0.653,1.72,2.84,180,235,cable_cost,mst_save=23.4%,,edges=7 post_wave_comp=4
+66-08,8,S,3,Coastal Cyclone,G,Chains & Cuts,0.0378,0.0191,0.505,2.73,0.83,176121,815400,matrix_ops,mat_save=78.4% drum=117/117,True,drum_dp=117 drum_greedy=117
+66-08,8,S,3,Coastal Cyclone,H,Hard Planning,0.2722,0.4361,1.602,10.57,3.62,2144,2146,tsp_plus_vc,sat=True/True rat=True/False tsp=2142/2142 vc=2/4,True,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-08,8,S,3,Coastal Cyclone,I,Nearest & Checksums,0.059,0.0415,0.703,2.36,2.36,13940,13940,min_sq_dist,exact_match=True,True,"pair=(3, 4) prod_digits=64"
+66-09,9,S,4,Urban Flash Flood,A,Relief Inventory,0.0912,0.0121,0.133,4.56,0.38,622,622,value,baseline_gap=0.0%,True,cap=65 wt=65/65 crates=10
+66-09,9,S,4,Urban Flash Flood,B,Route Planning,0.257,0.0386,0.15,11.7,4.43,81,81,target_cost_sum,bfs_ratio=1.0x,,reach=12->12 cut=False
+66-09,9,S,4,Urban Flash Flood,C,Rescue Scheduling,0.0425,0.0252,0.593,1.38,0.36,619,410,window_value,dp_gain=+50.98%,True,dp_cnt=9 max_cnt=9 eft_cnt=9
+66-09,9,S,4,Urban Flash Flood,D,Emergency Queue,0.0575,0.0869,1.511,0.84,0.93,629,629,weighted_wait,checksum_match=True,,released=32 max_wait=23 last_t=31
+66-09,9,S,4,Urban Flash Flood,E,Radio Logs,0.2611,0.2837,1.087,4.15,0.62,1630,1878,encoded_bits,huff_save=13.21%,True,matches=5 ed=3<=7 (greedy=11)
+66-09,9,S,4,Urban Flash Flood,F,Network Planning,0.0432,0.0293,0.678,2.27,3.48,251,453,cable_cost,mst_save=44.59%,,edges=11 post_wave_comp=1
+66-09,9,S,4,Urban Flash Flood,G,Chains & Cuts,0.039,0.0112,0.287,1.59,0.71,230090,884862,matrix_ops,mat_save=74.0% drum=98/98,True,drum_dp=98 drum_greedy=98
+66-09,9,S,4,Urban Flash Flood,H,Hard Planning,0.205,0.1927,0.94,9.2,3.88,3396,3400,tsp_plus_vc,sat=True/True rat=True/False tsp=3392/3392 vc=4/8,True,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-09,9,S,4,Urban Flash Flood,I,Nearest & Checksums,0.1463,0.0988,0.675,6.91,4.46,68872,68872,min_sq_dist,exact_match=True,True,"pair=(2, 4) prod_digits=128"
+66-10,10,S,5,Landslide Corridor,A,Relief Inventory,0.081,0.0144,0.178,4.13,0.4,676,676,value,baseline_gap=0.0%,True,cap=47 wt=47/47 crates=9
+66-10,10,S,5,Landslide Corridor,B,Route Planning,0.0828,0.0205,0.248,7.09,3.38,94,94,target_cost_sum,bfs_ratio=1.0x,,reach=8->2 cut=True
+66-10,10,S,5,Landslide Corridor,C,Rescue Scheduling,0.0249,0.006,0.241,1.17,0.34,528,456,window_value,dp_gain=+15.79%,True,dp_cnt=7 max_cnt=8 eft_cnt=8
+66-10,10,S,5,Landslide Corridor,D,Emergency Queue,0.043,0.0893,2.077,1.0,1.04,666,666,weighted_wait,checksum_match=True,,released=35 max_wait=32 last_t=36
+66-10,10,S,5,Landslide Corridor,E,Radio Logs,0.2724,0.3107,1.141,4.21,0.62,1420,1638,encoded_bits,huff_save=13.31%,True,matches=5 ed=3<=6 (greedy=8)
+66-10,10,S,5,Landslide Corridor,F,Network Planning,0.0291,0.0165,0.567,1.17,2.8,206,206,cable_cost,mst_save=0.0%,,edges=7 post_wave_comp=5
+66-10,10,S,5,Landslide Corridor,G,Chains & Cuts,0.0215,0.0106,0.493,1.27,0.77,244776,597492,matrix_ops,mat_save=59.03% drum=79/79,True,drum_dp=79 drum_greedy=79
+66-10,10,S,5,Landslide Corridor,H,Hard Planning,0.9837,0.1772,0.18,44.27,3.71,3396,3398,tsp_plus_vc,sat=True/True rat=True/False tsp=3394/3394 vc=2/4,True,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-10,10,S,5,Landslide Corridor,I,Nearest & Checksums,0.1647,0.1148,0.697,7.78,5.08,4573,4573,min_sq_dist,exact_match=True,True,"pair=(3, 4) prod_digits=144"
+66-11,11,S,6,Outbreak Camp,A,Relief Inventory,0.0871,0.017,0.195,3.13,0.35,529,529,value,baseline_gap=0.0%,True,cap=47 wt=47/47 crates=7
+66-11,11,S,6,Outbreak Camp,B,Route Planning,0.1636,0.045,0.275,7.48,3.4,93,93,target_cost_sum,bfs_ratio=1.0x,,reach=9->4 cut=True
+66-11,11,S,6,Outbreak Camp,C,Rescue Scheduling,0.0345,0.011,0.319,1.25,0.35,475,411,window_value,dp_gain=+15.57%,True,dp_cnt=8 max_cnt=8 eft_cnt=8
+66-11,11,S,6,Outbreak Camp,D,Emergency Queue,0.0678,0.1232,1.817,0.84,0.88,561,561,weighted_wait,checksum_match=True,,released=25 max_wait=23 last_t=25
+66-11,11,S,6,Outbreak Camp,E,Radio Logs,0.7267,0.8936,1.23,4.96,0.62,1945,2640,encoded_bits,huff_save=26.33%,True,matches=9 ed=4<=6 (greedy=17)
+66-11,11,S,6,Outbreak Camp,F,Network Planning,0.0353,0.0215,0.609,1.7,2.9,247,285,cable_cost,mst_save=13.33%,,edges=8 post_wave_comp=5
+66-11,11,S,6,Outbreak Camp,G,Chains & Cuts,0.0319,0.0124,0.389,2.14,0.83,211496,1126974,matrix_ops,mat_save=81.23% drum=72/72,True,drum_dp=72 drum_greedy=72
+66-11,11,S,6,Outbreak Camp,H,Hard Planning,0.2957,0.1892,0.64,12.37,3.62,3096,3098,tsp_plus_vc,sat=True/True rat=True/False tsp=3094/3094 vc=2/4,True,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-11,11,S,6,Outbreak Camp,I,Nearest & Checksums,0.0759,0.0608,0.801,3.26,3.26,13968,13968,min_sq_dist,exact_match=True,True,"pair=(2, 3) prod_digits=87"
+66-12,12,S,1,Delta Flood,A,Relief Inventory,0.0809,0.019,0.235,4.28,0.4,493,492,value,baseline_gap=0.2%,True,cap=60 wt=60/57 crates=7
+66-12,12,S,1,Delta Flood,B,Route Planning,0.0987,0.0272,0.276,6.7,3.43,128,147,target_cost_sum,bfs_ratio=1.148x,,reach=10->2 cut=True
+66-12,12,S,1,Delta Flood,C,Rescue Scheduling,0.0197,0.0063,0.32,1.27,0.34,613,613,window_value,dp_gain=+0.0%,True,dp_cnt=10 max_cnt=10 eft_cnt=10
+66-12,12,S,1,Delta Flood,D,Emergency Queue,0.0193,0.0297,1.539,0.56,0.6,186,186,weighted_wait,checksum_match=True,,released=14 max_wait=10 last_t=13
+66-12,12,S,1,Delta Flood,E,Radio Logs,0.2148,0.2029,0.945,4.12,0.62,1144,1338,encoded_bits,huff_save=14.5%,True,matches=5 ed=2<=4 (greedy=11)
+66-12,12,S,1,Delta Flood,F,Network Planning,0.0884,0.0362,0.41,1.91,3.02,247,391,cable_cost,mst_save=36.83%,,edges=9 post_wave_comp=3
+66-12,12,S,1,Delta Flood,G,Chains & Cuts,0.0663,0.0188,0.284,3.57,0.77,175086,1868076,matrix_ops,mat_save=90.63% drum=61/61,True,drum_dp=61 drum_greedy=61
+66-12,12,S,1,Delta Flood,H,Hard Planning,0.8318,0.6311,0.759,44.39,4.04,3387,3712,tsp_plus_vc,sat=True/True rat=True/False tsp=3384/3706 vc=3/6,True,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-12,12,S,1,Delta Flood,I,Nearest & Checksums,0.1523,0.1088,0.714,7.28,4.82,8530,8530,min_sq_dist,exact_match=True,True,"pair=(5, 6) prod_digits=136"
+66-13,13,S,2,Mountain Earthquake,A,Relief Inventory,0.2052,0.0213,0.104,7.75,0.41,690,679,value,baseline_gap=1.59%,True,cap=109 wt=108/104 crates=11
+66-13,13,S,2,Mountain Earthquake,B,Route Planning,0.1089,0.0454,0.417,7.58,4.29,132,132,target_cost_sum,bfs_ratio=1.0x,,reach=11->8 cut=True
+66-13,13,S,2,Mountain Earthquake,C,Rescue Scheduling,0.018,0.0045,0.25,0.83,0.3,219,173,window_value,dp_gain=+26.59%,True,dp_cnt=5 max_cnt=6 eft_cnt=6
+66-13,13,S,2,Mountain Earthquake,D,Emergency Queue,0.0267,0.037,1.386,0.75,0.76,404,404,weighted_wait,checksum_match=True,,released=18 max_wait=15 last_t=18
+66-13,13,S,2,Mountain Earthquake,E,Radio Logs,0.3988,0.3141,0.788,5.07,0.62,1777,2052,encoded_bits,huff_save=13.4%,True,matches=7 ed=4<=5 (greedy=17)
+66-13,13,S,2,Mountain Earthquake,F,Network Planning,0.0404,0.0416,1.03,2.16,3.31,277,277,cable_cost,mst_save=0.0%,,edges=10 post_wave_comp=4
+66-13,13,S,2,Mountain Earthquake,G,Chains & Cuts,0.0345,0.0133,0.386,2.15,0.83,201700,811624,matrix_ops,mat_save=75.15% drum=228/228,True,drum_dp=228 drum_greedy=228
+66-13,13,S,2,Mountain Earthquake,H,Hard Planning,0.6865,0.2299,0.335,44.35,4.04,3761,3996,tsp_plus_vc,sat=True/True rat=True/False tsp=3758/3990 vc=3/6,True,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-13,13,S,2,Mountain Earthquake,I,Nearest & Checksums,0.1799,0.1285,0.714,8.45,5.59,12905,12905,min_sq_dist,exact_match=True,True,"pair=(2, 7) prod_digits=159"
+66-14,14,S,3,Coastal Cyclone,A,Relief Inventory,0.0373,0.0096,0.257,2.31,0.34,392,392,value,baseline_gap=0.0%,True,cap=33 wt=33/33 crates=6
+66-14,14,S,3,Coastal Cyclone,B,Route Planning,0.1056,0.0256,0.242,8.6,3.45,134,134,target_cost_sum,bfs_ratio=1.0x,,reach=9->1 cut=True
+66-14,14,S,3,Coastal Cyclone,C,Rescue Scheduling,0.0171,0.0048,0.281,0.88,0.32,193,187,window_value,dp_gain=+3.21%,True,dp_cnt=3 max_cnt=3 eft_cnt=3
+66-14,14,S,3,Coastal Cyclone,D,Emergency Queue,0.034,0.0726,2.135,0.84,0.88,624,624,weighted_wait,checksum_match=True,,released=28 max_wait=22 last_t=28
+66-14,14,S,3,Coastal Cyclone,E,Radio Logs,0.3357,0.3468,1.033,4.48,0.62,1817,2160,encoded_bits,huff_save=15.88%,True,matches=5 ed=3<=3 (greedy=16)
+66-14,14,S,3,Coastal Cyclone,F,Network Planning,0.052,0.0522,1.004,1.7,2.93,243,342,cable_cost,mst_save=28.95%,,edges=8 post_wave_comp=6
+66-14,14,S,3,Coastal Cyclone,G,Chains & Cuts,0.0284,0.0221,0.778,1.59,0.71,45144,199956,matrix_ops,mat_save=77.42% drum=96/96,True,drum_dp=96 drum_greedy=96
+66-14,14,S,3,Coastal Cyclone,H,Hard Planning,0.8842,0.2311,0.261,44.48,4.04,3909,4386,tsp_plus_vc,sat=True/True rat=True/False tsp=3906/4380 vc=3/6,True,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-14,14,S,3,Coastal Cyclone,I,Nearest & Checksums,0.1006,0.0745,0.741,2.98,2.98,20173,20173,min_sq_dist,exact_match=True,True,"pair=(4, 7) prod_digits=80"
+66-15,15,S,4,Urban Flash Flood,A,Relief Inventory,0.0343,0.0099,0.289,1.73,0.34,300,300,value,baseline_gap=0.0%,True,cap=25 wt=25/23 crates=6
+66-15,15,S,4,Urban Flash Flood,B,Route Planning,0.082,0.028,0.341,5.95,3.42,92,92,target_cost_sum,bfs_ratio=1.0x,,reach=8->8 cut=False
+66-15,15,S,4,Urban Flash Flood,C,Rescue Scheduling,0.0194,0.0065,0.335,1.27,0.34,633,607,window_value,dp_gain=+4.28%,True,dp_cnt=10 max_cnt=10 eft_cnt=10
+66-15,15,S,4,Urban Flash Flood,D,Emergency Queue,0.0357,0.0662,1.854,0.84,0.88,350,350,weighted_wait,checksum_match=True,,released=31 max_wait=14 last_t=31
+66-15,15,S,4,Urban Flash Flood,E,Radio Logs,0.498,0.4365,0.877,4.34,0.62,1353,1560,encoded_bits,huff_save=13.27%,True,matches=5 ed=2<=7 (greedy=17)
+66-15,15,S,4,Urban Flash Flood,F,Network Planning,0.0448,0.0263,0.587,1.81,2.95,179,313,cable_cost,mst_save=42.81%,,edges=7 post_wave_comp=1
+66-15,15,S,4,Urban Flash Flood,G,Chains & Cuts,0.0307,0.0144,0.469,1.66,0.83,117984,136800,matrix_ops,mat_save=13.75% drum=136/136,True,drum_dp=136 drum_greedy=136
+66-15,15,S,4,Urban Flash Flood,H,Hard Planning,0.4539,0.1097,0.242,20.2,4.04,3536,3554,tsp_plus_vc,sat=True/True rat=True/False tsp=3534/3550 vc=2/4,True,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-15,15,S,4,Urban Flash Flood,I,Nearest & Checksums,0.0862,0.0628,0.729,3.03,3.03,13745,13745,min_sq_dist,exact_match=True,True,"pair=(3, 5) prod_digits=80"
+66-16,16,S,5,Landslide Corridor,A,Relief Inventory,0.0914,0.0135,0.148,4.71,0.41,597,595,value,baseline_gap=0.34%,True,cap=60 wt=58/56 crates=8
+66-16,16,S,5,Landslide Corridor,B,Route Planning,0.0914,0.028,0.306,7.14,4.32,219,219,target_cost_sum,bfs_ratio=1.0x,,reach=11->5 cut=True
+66-16,16,S,5,Landslide Corridor,C,Rescue Scheduling,0.0173,0.0052,0.301,0.98,0.32,368,278,window_value,dp_gain=+32.37%,True,dp_cnt=7 max_cnt=7 eft_cnt=7
+66-16,16,S,5,Landslide Corridor,D,Emergency Queue,0.038,0.0676,1.779,0.84,0.88,463,463,weighted_wait,checksum_match=True,,released=31 max_wait=19 last_t=31
+66-16,16,S,5,Landslide Corridor,E,Radio Logs,0.2922,0.2985,1.022,4.72,0.62,1377,1590,encoded_bits,huff_save=13.4%,True,matches=5 ed=3<=3 (greedy=20)
+66-16,16,S,5,Landslide Corridor,F,Network Planning,0.0432,0.0235,0.544,1.66,3.3,316,316,cable_cost,mst_save=0.0%,,edges=10 post_wave_comp=4
+66-16,16,S,5,Landslide Corridor,G,Chains & Cuts,0.0346,0.0209,0.604,2.23,0.83,118470,461448,matrix_ops,mat_save=74.33% drum=115/115,True,drum_dp=115 drum_greedy=115
+66-16,16,S,5,Landslide Corridor,H,Hard Planning,0.7742,0.165,0.213,44.62,4.04,4271,5142,tsp_plus_vc,sat=True/True rat=True/False tsp=4268/5136 vc=3/6,True,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-16,16,S,5,Landslide Corridor,I,Nearest & Checksums,0.1642,0.1245,0.758,7.37,4.77,48497,48497,min_sq_dist,exact_match=True,True,"pair=(1, 6) prod_digits=136"
+66-17,17,S,6,Outbreak Camp,A,Relief Inventory,0.1659,0.0252,0.152,4.35,0.4,556,531,value,baseline_gap=4.5%,True,cap=57 wt=57/53 crates=7
+66-17,17,S,6,Outbreak Camp,B,Route Planning,0.1593,0.0602,0.378,6.14,4.29,172,176,target_cost_sum,bfs_ratio=1.023x,,reach=11->10 cut=True
+66-17,17,S,6,Outbreak Camp,C,Rescue Scheduling,0.027,0.008,0.296,0.75,0.29,350,269,window_value,dp_gain=+30.11%,True,dp_cnt=5 max_cnt=5 eft_cnt=5
+66-17,17,S,6,Outbreak Camp,D,Emergency Queue,0.0497,0.0768,1.545,0.69,0.73,188,188,weighted_wait,checksum_match=True,,released=21 max_wait=10 last_t=20
+66-17,17,S,6,Outbreak Camp,E,Radio Logs,0.5292,0.2847,0.538,4.33,0.62,1156,1662,encoded_bits,huff_save=30.45%,True,matches=6 ed=4<=5 (greedy=14)
+66-17,17,S,6,Outbreak Camp,F,Network Planning,0.045,0.027,0.6,1.72,3.31,227,277,cable_cost,mst_save=18.05%,,edges=10 post_wave_comp=2
+66-17,17,S,6,Outbreak Camp,G,Chains & Cuts,0.0391,0.0142,0.363,2.78,0.83,76832,182800,matrix_ops,mat_save=57.97% drum=131/131,True,drum_dp=131 drum_greedy=131
+66-17,17,S,6,Outbreak Camp,H,Hard Planning,0.264,0.0739,0.28,8.61,3.55,2250,2252,tsp_plus_vc,sat=True/True rat=True/False tsp=2248/2248 vc=2/4,True,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-17,17,S,6,Outbreak Camp,I,Nearest & Checksums,0.1477,0.1158,0.784,7.73,5.11,3620,3620,min_sq_dist,exact_match=True,True,"pair=(1, 3) prod_digits=143"
+66-18,18,S,1,Delta Flood,A,Relief Inventory,0.0683,0.012,0.176,3.49,0.38,422,414,value,baseline_gap=1.9%,True,cap=53 wt=50/51 crates=7
+66-18,18,S,1,Delta Flood,B,Route Planning,0.1221,0.0401,0.328,8.58,4.35,123,153,target_cost_sum,bfs_ratio=1.244x,,reach=12->3 cut=True
+66-18,18,S,1,Delta Flood,C,Rescue Scheduling,0.0196,0.0052,0.265,0.89,0.3,327,244,window_value,dp_gain=+34.02%,True,dp_cnt=6 max_cnt=6 eft_cnt=6
+66-18,18,S,1,Delta Flood,D,Emergency Queue,0.0203,0.0259,1.276,0.56,0.6,38,38,weighted_wait,checksum_match=True,,released=13 max_wait=7 last_t=12
+66-18,18,S,1,Delta Flood,E,Radio Logs,0.3045,0.2647,0.869,4.73,0.62,1399,1620,encoded_bits,huff_save=13.64%,True,matches=5 ed=4<=4 (greedy=5)
+66-18,18,S,1,Delta Flood,F,Network Planning,0.0781,0.0288,0.369,2.15,3.39,327,457,cable_cost,mst_save=28.45%,,edges=11 post_wave_comp=6
+66-18,18,S,1,Delta Flood,G,Chains & Cuts,0.0389,0.0156,0.401,2.66,0.77,397152,397152,matrix_ops,mat_save=0.0% drum=80/80,True,drum_dp=80 drum_greedy=80
+66-18,18,S,1,Delta Flood,H,Hard Planning,0.3381,0.0815,0.241,19.52,3.49,3698,3884,tsp_plus_vc,sat=True/True rat=True/False tsp=3696/3880 vc=2/4,True,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-18,18,S,1,Delta Flood,I,Nearest & Checksums,0.1056,0.0867,0.821,4.01,4.01,11866,11866,min_sq_dist,exact_match=True,True,"pair=(1, 5) prod_digits=111"
+66-19,19,S,2,Mountain Earthquake,A,Relief Inventory,0.0484,0.0106,0.219,2.74,0.35,454,454,value,baseline_gap=0.0%,True,cap=38 wt=35/35 crates=6
+66-19,19,S,2,Mountain Earthquake,B,Route Planning,0.0734,0.0253,0.345,6.41,3.36,113,113,target_cost_sum,bfs_ratio=1.0x,,reach=8->1 cut=True
+66-19,19,S,2,Mountain Earthquake,C,Rescue Scheduling,0.0221,0.0075,0.339,1.34,0.36,517,438,window_value,dp_gain=+18.04%,True,dp_cnt=9 max_cnt=10 eft_cnt=10
+66-19,19,S,2,Mountain Earthquake,D,Emergency Queue,0.0222,0.0281,1.266,0.59,0.62,96,96,weighted_wait,checksum_match=True,,released=16 max_wait=4 last_t=21
+66-19,19,S,2,Mountain Earthquake,E,Radio Logs,0.4121,0.5264,1.277,6.21,0.62,2342,2700,encoded_bits,huff_save=13.26%,True,matches=5 ed=5<=10 (greedy=17)
+66-19,19,S,2,Mountain Earthquake,F,Network Planning,0.0532,0.0331,0.622,1.72,2.85,182,182,cable_cost,mst_save=0.0%,,edges=7 post_wave_comp=4
+66-19,19,S,2,Mountain Earthquake,G,Chains & Cuts,0.073,0.0196,0.268,3.46,0.77,191983,191983,matrix_ops,mat_save=0.0% drum=102/102,True,drum_dp=102 drum_greedy=102
+66-19,19,S,2,Mountain Earthquake,H,Hard Planning,0.4391,0.3628,0.826,8.46,3.55,3091,3092,tsp_plus_vc,sat=True/True rat=True/True tsp=3088/3088 vc=3/4,True,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-19,19,S,2,Mountain Earthquake,I,Nearest & Checksums,0.1447,0.1265,0.874,3.49,3.49,90770,90770,min_sq_dist,exact_match=True,True,"pair=(2, 5) prod_digits=96"
+66-20,20,M,3,Coastal Cyclone,A,Relief Inventory,2.1776,0.0634,0.029,41.25,1.09,2831,2813,value,baseline_gap=0.64%,,cap=289 wt=289/286 crates=39
+66-20,20,M,3,Coastal Cyclone,B,Route Planning,0.4296,0.085,0.198,24.48,12.16,248,264,target_cost_sum,bfs_ratio=1.065x,,reach=45->1 cut=True
+66-20,20,M,3,Coastal Cyclone,C,Rescue Scheduling,0.0798,0.0251,0.315,4.26,0.88,236,157,window_value,dp_gain=+50.32%,,dp_cnt=3 max_cnt=3 eft_cnt=3
+66-20,20,M,3,Coastal Cyclone,D,Emergency Queue,0.7344,6.269,8.536,12.93,12.96,66607,66607,weighted_wait,checksum_match=True,,released=425 max_wait=372 last_t=424
+66-20,20,M,3,Coastal Cyclone,E,Radio Logs,2.4537,3.6797,1.5,39.15,0.62,16737,19692,encoded_bits,huff_save=15.01%,True,matches=7 ed=12<=17 (greedy=65)
+66-20,20,M,3,Coastal Cyclone,F,Network Planning,0.1069,0.1001,0.936,6.46,9.64,1257,1412,cable_cost,mst_save=10.98%,,edges=44 post_wave_comp=22
+66-20,20,M,3,Coastal Cyclone,G,Chains & Cuts,0.7331,0.0461,0.063,36.24,1.14,91974,364440,matrix_ops,mat_save=74.76% drum=313/313,,drum_dp=313 drum_greedy=313
+66-20,20,M,3,Coastal Cyclone,H,Hard Planning,18.2732,0.4058,0.022,966.71,5.15,4280,5424,tsp_plus_vc,sat=True/True rat=True/False tsp=4278/5420 vc=2/4,,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-20,20,M,3,Coastal Cyclone,I,Nearest & Checksums,1.2089,1.3457,1.113,33.57,21.84,7184,7184,min_sq_dist,exact_match=True,True,"pair=(3, 10) prod_digits=647"
+66-21,21,M,4,Urban Flash Flood,A,Relief Inventory,1.4847,0.0531,0.036,35.29,0.98,2207,2198,value,baseline_gap=0.41%,,cap=281 wt=281/278 crates=36
+66-21,21,M,4,Urban Flash Flood,B,Route Planning,0.3912,0.1124,0.287,17.25,8.68,125,168,target_cost_sum,bfs_ratio=1.344x,,reach=39->37 cut=False
+66-21,21,M,4,Urban Flash Flood,C,Rescue Scheduling,0.1153,0.0414,0.359,8.72,2.23,1695,1340,window_value,dp_gain=+26.49%,,dp_cnt=23 max_cnt=24 eft_cnt=24
+66-21,21,M,4,Urban Flash Flood,D,Emergency Queue,0.6388,8.5335,13.359,16.64,16.68,92611,92611,weighted_wait,checksum_match=True,,released=512 max_wait=461 last_t=511
+66-21,21,M,4,Urban Flash Flood,E,Radio Logs,3.337,4.654,1.395,67.2,0.62,20819,23646,encoded_bits,huff_save=11.96%,True,matches=7 ed=14<=17 (greedy=65)
+66-21,21,M,4,Urban Flash Flood,F,Network Planning,0.1443,0.1066,0.739,5.66,8.66,934,1449,cable_cost,mst_save=35.54%,,edges=38 post_wave_comp=3
+66-21,21,M,4,Urban Flash Flood,G,Chains & Cuts,1.0737,0.0526,0.049,41.24,1.3,188490,3076354,matrix_ops,mat_save=93.87% drum=1056/1056,,drum_dp=1056 drum_greedy=1056
+66-21,21,M,4,Urban Flash Flood,H,Hard Planning,8.3239,0.522,0.063,451.4,5.15,3436,3670,tsp_plus_vc,sat=True/True rat=True/True tsp=3424/3650 vc=12/20,,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-21,21,M,4,Urban Flash Flood,I,Nearest & Checksums,0.9316,1.1741,1.26,28.12,18.21,5785,5785,min_sq_dist,exact_match=True,True,"pair=(4, 8) prod_digits=536"
+66-22,22,M,5,Landslide Corridor,A,Relief Inventory,1.1527,0.0614,0.053,26.17,0.91,2078,2070,value,baseline_gap=0.38%,,cap=188 wt=188/188 crates=29
+66-22,22,M,5,Landslide Corridor,B,Route Planning,0.3259,0.0829,0.254,18.16,8.37,262,262,target_cost_sum,bfs_ratio=1.0x,,reach=40->2 cut=True
+66-22,22,M,5,Landslide Corridor,C,Rescue Scheduling,0.1361,0.0335,0.246,5.39,0.97,1648,1279,window_value,dp_gain=+28.85%,,dp_cnt=22 max_cnt=22 eft_cnt=22
+66-22,22,M,5,Landslide Corridor,D,Emergency Queue,0.3963,3.3426,8.435,7.8,7.84,43120,43120,weighted_wait,checksum_match=True,,released=313 max_wait=279 last_t=312
+66-22,22,M,5,Landslide Corridor,E,Radio Logs,1.9087,2.7177,1.424,30.3,0.62,12289,13992,encoded_bits,huff_save=12.17%,True,matches=5 ed=10<=11 (greedy=55)
+66-22,22,M,5,Landslide Corridor,F,Network Planning,0.0799,0.0572,0.716,4.89,8.26,1197,1197,cable_cost,mst_save=0.0%,,edges=39 post_wave_comp=31
+66-22,22,M,5,Landslide Corridor,G,Chains & Cuts,2.3372,0.0604,0.026,78.75,1.49,648258,8426460,matrix_ops,mat_save=92.31% drum=1792/1792,,drum_dp=1792 drum_greedy=1792
+66-22,22,M,5,Landslide Corridor,H,Hard Planning,58.5681,0.51,0.009,37.03,5.66,3941,4684,tsp_plus_vc,sat=True/True rat=True/False tsp=3932/4666 vc=9/18,,tsp_method=BranchAndBound vc_method=FPT-BranchAndBound
+66-22,22,M,5,Landslide Corridor,I,Nearest & Checksums,1.3297,1.0965,0.825,29.6,18.85,7225,7225,min_sq_dist,exact_match=True,True,"pair=(1, 5) prod_digits=560"
+66-23,23,M,6,Outbreak Camp,A,Relief Inventory,1.8824,0.0751,0.04,37.75,1.12,2796,2796,value,baseline_gap=0.0%,,cap=285 wt=285/285 crates=43
+66-23,23,M,6,Outbreak Camp,B,Route Planning,0.3266,0.0926,0.284,18.48,8.4,225,265,target_cost_sum,bfs_ratio=1.178x,,reach=40->1 cut=True
+66-23,23,M,6,Outbreak Camp,C,Rescue Scheduling,0.1418,0.0448,0.316,7.22,1.27,1745,1540,window_value,dp_gain=+13.31%,,dp_cnt=28 max_cnt=30 eft_cnt=30
+66-23,23,M,6,Outbreak Camp,D,Emergency Queue,0.845,9.1133,10.785,19.89,19.93,104176,104176,weighted_wait,checksum_match=True,,released=580 max_wait=513 last_t=579
+66-23,23,M,6,Outbreak Camp,E,Radio Logs,2.4009,3.0991,1.291,38.12,0.62,12016,16248,encoded_bits,huff_save=26.05%,True,matches=5 ed=13<=13 (greedy=62)
+66-23,23,M,6,Outbreak Camp,F,Network Planning,0.1645,0.1453,0.883,5.1,8.35,938,1180,cable_cost,mst_save=20.51%,,edges=39 post_wave_comp=21
+66-23,23,M,6,Outbreak Camp,G,Chains & Cuts,2.2441,0.066,0.029,34.16,1.75,305720,6227634,matrix_ops,mat_save=95.09% drum=1739/1739,,drum_dp=1739 drum_greedy=1739
+66-23,23,M,6,Outbreak Camp,H,Hard Planning,21.4216,0.5584,0.026,966.44,5.15,3871,3890,tsp_plus_vc,sat=True/True rat=True/False tsp=3862/3874 vc=9/16,,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-23,23,M,6,Outbreak Camp,I,Nearest & Checksums,1.1327,1.2306,1.086,30.66,19.54,1924,1924,min_sq_dist,exact_match=True,True,"pair=(4, 10) prod_digits=584"
+66-24,24,M,1,Delta Flood,A,Relief Inventory,1.3594,0.0625,0.046,29.1,0.92,2267,2248,value,baseline_gap=0.84%,,cap=211 wt=211/210 crates=31
+66-24,24,M,1,Delta Flood,B,Route Planning,0.3877,0.0976,0.252,23.5,12.34,138,138,target_cost_sum,bfs_ratio=1.0x,,reach=46->4 cut=True
+66-24,24,M,1,Delta Flood,C,Rescue Scheduling,0.121,0.0436,0.36,7.37,1.31,1853,1362,window_value,dp_gain=+36.05%,,dp_cnt=24 max_cnt=27 eft_cnt=27
+66-24,24,M,1,Delta Flood,D,Emergency Queue,0.6508,7.5917,11.665,16.61,16.65,92519,92519,weighted_wait,checksum_match=True,,released=511 max_wait=457 last_t=510
+66-24,24,M,1,Delta Flood,E,Radio Logs,2.4235,4.4946,1.855,27.55,0.62,20619,23418,encoded_bits,huff_save=11.95%,True,matches=7 ed=11<=16 (greedy=39)
+66-24,24,M,1,Delta Flood,F,Network Planning,0.1104,0.1015,0.919,6.17,9.83,1131,1445,cable_cost,mst_save=21.73%,,edges=45 post_wave_comp=34
+66-24,24,M,1,Delta Flood,G,Chains & Cuts,2.165,0.0807,0.037,69.37,1.76,319161,1477168,matrix_ops,mat_save=78.39% drum=725/725,,drum_dp=725 drum_greedy=725
+66-24,24,M,1,Delta Flood,H,Hard Planning,19.5693,1.3072,0.067,965.64,5.02,2832,2834,tsp_plus_vc,sat=True/True rat=True/False tsp=2830/2830 vc=2/4,,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-24,24,M,1,Delta Flood,I,Nearest & Checksums,1.1801,1.1027,0.934,29.99,19.38,289,289,min_sq_dist,exact_match=True,True,"pair=(3, 9) prod_digits=576"
+66-25,25,M,2,Mountain Earthquake,A,Relief Inventory,1.4645,0.0688,0.047,30.7,0.98,2462,2456,value,baseline_gap=0.24%,,cap=227 wt=227/226 crates=37
+66-25,25,M,2,Mountain Earthquake,B,Route Planning,0.3953,0.1164,0.294,23.62,12.28,131,131,target_cost_sum,bfs_ratio=1.0x,,reach=47->10 cut=True
+66-25,25,M,2,Mountain Earthquake,C,Rescue Scheduling,0.1244,0.0405,0.326,7.19,1.23,1932,1492,window_value,dp_gain=+29.49%,,dp_cnt=26 max_cnt=28 eft_cnt=28
+66-25,25,M,2,Mountain Earthquake,D,Emergency Queue,0.5415,5.5266,10.206,11.37,11.06,186177,186177,weighted_wait,checksum_match=True,,released=392 max_wait=359 last_t=391
+66-25,25,M,2,Mountain Earthquake,E,Radio Logs,2.7584,3.7131,1.346,41.98,0.62,19195,21840,encoded_bits,huff_save=12.11%,True,matches=8 ed=13<=16 (greedy=57)
+66-25,25,M,2,Mountain Earthquake,F,Network Planning,0.1118,0.0762,0.682,6.41,9.77,1326,1517,cable_cost,mst_save=12.59%,,edges=46 post_wave_comp=24
+66-25,25,M,2,Mountain Earthquake,G,Chains & Cuts,0.8557,0.044,0.051,36.02,1.3,493362,3300621,matrix_ops,mat_save=85.05% drum=1211/1211,,drum_dp=1211 drum_greedy=1211
+66-25,25,M,2,Mountain Earthquake,H,Hard Planning,3.576,0.7728,0.216,210.14,5.15,3362,3366,tsp_plus_vc,sat=True/True rat=True/False tsp=3358/3358 vc=4/8,,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-25,25,M,2,Mountain Earthquake,I,Nearest & Checksums,1.1397,1.0509,0.922,29.65,19.15,9533,9533,min_sq_dist,exact_match=True,True,"pair=(3, 4) prod_digits=568"
+66-26,26,M,3,Coastal Cyclone,A,Relief Inventory,0.6481,0.0405,0.062,18.69,0.72,1820,1802,value,baseline_gap=0.99%,,cap=177 wt=176/175 crates=25
+66-26,26,M,3,Coastal Cyclone,B,Route Planning,0.3088,0.0689,0.223,16.16,8.3,299,299,target_cost_sum,bfs_ratio=1.0x,,reach=36->1 cut=True
+66-26,26,M,3,Coastal Cyclone,C,Rescue Scheduling,0.1157,0.0387,0.334,7.5,2.25,232,214,window_value,dp_gain=+8.41%,,dp_cnt=3 max_cnt=3 eft_cnt=3
+66-26,26,M,3,Coastal Cyclone,D,Emergency Queue,0.6138,6.4327,10.48,15.14,15.18,75841,75841,weighted_wait,checksum_match=True,,released=464 max_wait=398 last_t=463
+66-26,26,M,3,Coastal Cyclone,E,Radio Logs,2.8032,3.6436,1.3,68.62,0.62,16107,18948,encoded_bits,huff_save=14.99%,True,matches=7 ed=17<=18 (greedy=86)
+66-26,26,M,3,Coastal Cyclone,F,Network Planning,0.0815,0.0606,0.744,4.84,8.26,910,1066,cable_cost,mst_save=14.63%,,edges=35 post_wave_comp=25
+66-26,26,M,3,Coastal Cyclone,G,Chains & Cuts,0.6951,0.0477,0.069,31.74,1.3,204074,7805070,matrix_ops,mat_save=97.39% drum=1117/1117,,drum_dp=1117 drum_greedy=1117
+66-26,26,M,3,Coastal Cyclone,H,Hard Planning,17.8673,0.5198,0.029,966.51,5.27,4338,4790,tsp_plus_vc,sat=True/True rat=True/False tsp=4330/4774 vc=8/16,,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-26,26,M,3,Coastal Cyclone,I,Nearest & Checksums,0.5208,0.5804,1.114,18.9,12.22,13369,13369,min_sq_dist,exact_match=True,True,"pair=(0, 3) prod_digits=360"
+66-27,27,M,4,Urban Flash Flood,A,Relief Inventory,1.0982,0.0978,0.089,25.92,0.77,1949,1932,value,baseline_gap=0.87%,,cap=245 wt=245/239 crates=28
+66-27,27,M,4,Urban Flash Flood,B,Route Planning,0.6545,0.1133,0.173,19.61,8.68,245,329,target_cost_sum,bfs_ratio=1.343x,,reach=37->34 cut=True
+66-27,27,M,4,Urban Flash Flood,C,Rescue Scheduling,0.1282,0.0437,0.341,9.16,2.34,1469,891,window_value,dp_gain=+64.87%,,dp_cnt=21 max_cnt=26 eft_cnt=26
+66-27,27,M,4,Urban Flash Flood,D,Emergency Queue,0.4542,4.6534,10.245,11.21,11.25,52176,52176,weighted_wait,checksum_match=True,,released=396 max_wait=346 last_t=397
+66-27,27,M,4,Urban Flash Flood,E,Radio Logs,1.5479,2.4046,1.553,21.01,0.62,11786,13422,encoded_bits,huff_save=12.19%,True,matches=5 ed=9<=13 (greedy=43)
+66-27,27,M,4,Urban Flash Flood,F,Network Planning,0.1249,0.0822,0.658,5.44,8.6,793,1118,cable_cost,mst_save=29.07%,,edges=36 post_wave_comp=4
+66-27,27,M,4,Urban Flash Flood,G,Chains & Cuts,1.6937,0.0736,0.043,59.21,1.82,149802,2963234,matrix_ops,mat_save=94.94% drum=704/704,,drum_dp=704 drum_greedy=704
+66-27,27,M,4,Urban Flash Flood,H,Hard Planning,18.5093,0.4583,0.025,968.59,5.77,3630,3884,tsp_plus_vc,sat=True/True rat=True/False tsp=3620/3866 vc=10/18,,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-27,27,M,4,Urban Flash Flood,I,Nearest & Checksums,0.6022,0.602,1.0,21.42,13.8,257,257,min_sq_dist,exact_match=True,True,"pair=(0, 7) prod_digits=408"
+66-28,28,M,5,Landslide Corridor,A,Relief Inventory,1.6962,0.0693,0.041,37.81,1.06,2582,2575,value,baseline_gap=0.27%,,cap=268 wt=268/266 crates=39
+66-28,28,M,5,Landslide Corridor,B,Route Planning,0.3319,0.0833,0.251,23.8,12.16,312,312,target_cost_sum,bfs_ratio=1.0x,,reach=50->4 cut=True
+66-28,28,M,5,Landslide Corridor,C,Rescue Scheduling,0.0876,0.0231,0.264,4.61,0.84,1148,689,window_value,dp_gain=+66.62%,,dp_cnt=17 max_cnt=18 eft_cnt=18
+66-28,28,M,5,Landslide Corridor,D,Emergency Queue,0.4335,4.1057,9.471,10.49,10.53,44823,44823,weighted_wait,checksum_match=True,,released=373 max_wait=332 last_t=374
+66-28,28,M,5,Landslide Corridor,E,Radio Logs,3.3583,4.5238,1.347,64.09,0.62,20818,23658,encoded_bits,huff_save=12.0%,True,matches=6 ed=14<=16 (greedy=39)
+66-28,28,M,5,Landslide Corridor,F,Network Planning,0.1199,0.0743,0.62,6.45,9.64,1572,1572,cable_cost,mst_save=0.0%,,edges=49 post_wave_comp=26
+66-28,28,M,5,Landslide Corridor,G,Chains & Cuts,0.6295,0.0522,0.083,16.23,1.43,149722,4381650,matrix_ops,mat_save=96.58% drum=1033/1033,,drum_dp=1033 drum_greedy=1033
+66-28,28,M,5,Landslide Corridor,H,Hard Planning,8.3271,0.9736,0.117,452.16,5.43,3256,4238,tsp_plus_vc,sat=True/True rat=True/False tsp=3250/4226 vc=6/12,,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-28,28,M,5,Landslide Corridor,I,Nearest & Checksums,1.3466,1.2487,0.927,32.33,21.17,853,853,min_sq_dist,exact_match=True,True,"pair=(0, 8) prod_digits=624"
+66-29,29,M,6,Outbreak Camp,A,Relief Inventory,1.507,0.0541,0.036,33.91,0.92,2413,2413,value,baseline_gap=0.0%,,cap=297 wt=296/296 crates=38
+66-29,29,M,6,Outbreak Camp,B,Route Planning,0.3051,0.0748,0.245,17.6,8.4,195,195,target_cost_sum,bfs_ratio=1.0x,,reach=40->1 cut=True
+66-29,29,M,6,Outbreak Camp,C,Rescue Scheduling,0.1175,0.0411,0.35,7.39,1.25,1644,1320,window_value,dp_gain=+24.55%,,dp_cnt=23 max_cnt=23 eft_cnt=23
+66-29,29,M,6,Outbreak Camp,D,Emergency Queue,0.7513,11.3049,15.047,20.24,20.28,124113,124113,weighted_wait,checksum_match=True,,released=591 max_wait=525 last_t=590
+66-29,29,M,6,Outbreak Camp,E,Radio Logs,2.7906,4.9339,1.768,15.31,0.62,17563,23706,encoded_bits,huff_save=25.91%,True,matches=5 ed=7<=11 (greedy=15)
+66-29,29,M,6,Outbreak Camp,F,Network Planning,0.0994,0.0675,0.679,5.21,8.38,1113,1274,cable_cost,mst_save=12.64%,,edges=39 post_wave_comp=16
+66-29,29,M,6,Outbreak Camp,G,Chains & Cuts,1.1492,0.0592,0.052,46.74,1.3,187914,3230100,matrix_ops,mat_save=94.18% drum=904/904,,drum_dp=904 drum_greedy=904
+66-29,29,M,6,Outbreak Camp,H,Hard Planning,1260.8613,3.6588,0.003,57.3,6.67,4556,5288,tsp_plus_vc,sat=True/False rat=True/False tsp=4554/5284 vc=2/4,,tsp_method=BranchAndBound(budget) vc_method=FPT-BranchAndBound
+66-29,29,M,6,Outbreak Camp,I,Nearest & Checksums,0.9035,0.9725,1.076,25.01,16.06,505,505,min_sq_dist,exact_match=True,True,"pair=(2, 13) prod_digits=472"
+66-30,30,M,1,Delta Flood,A,Relief Inventory,1.143,0.0438,0.038,24.7,0.73,1792,1783,value,baseline_gap=0.5%,,cap=245 wt=245/244 crates=28
+66-30,30,M,1,Delta Flood,B,Route Planning,0.4628,0.1225,0.265,25.51,12.72,315,337,target_cost_sum,bfs_ratio=1.07x,,reach=56->11 cut=True
+66-30,30,M,1,Delta Flood,C,Rescue Scheduling,0.1402,0.0388,0.277,6.06,1.05,1440,907,window_value,dp_gain=+58.77%,,dp_cnt=20 max_cnt=20 eft_cnt=20
+66-30,30,M,1,Delta Flood,D,Emergency Queue,0.5751,5.0812,8.835,10.49,10.53,50114,50114,weighted_wait,checksum_match=True,,released=375 max_wait=324 last_t=374
+66-30,30,M,1,Delta Flood,E,Radio Logs,2.2823,4.3962,1.926,20.29,0.62,19675,22320,encoded_bits,huff_save=11.85%,True,matches=9 ed=8<=12 (greedy=33)
+66-30,30,M,1,Delta Flood,F,Network Planning,0.1247,0.0895,0.718,6.78,10.2,1424,1858,cable_cost,mst_save=23.36%,,edges=55 post_wave_comp=30
+66-30,30,M,1,Delta Flood,G,Chains & Cuts,1.2328,0.078,0.063,41.39,1.81,340413,6454105,matrix_ops,mat_save=94.73% drum=800/800,,drum_dp=800 drum_greedy=800
+66-30,30,M,1,Delta Flood,H,Hard Planning,1582.7764,0.3938,0.0,45.98,6.74,4384,4854,tsp_plus_vc,sat=True/True rat=True/False tsp=4378/4842 vc=6/12,,tsp_method=BranchAndBound(budget) vc_method=FPT-BranchAndBound
+66-30,30,M,1,Delta Flood,I,Nearest & Checksums,0.561,0.5945,1.06,19.96,12.79,3341,3341,min_sq_dist,exact_match=True,True,"pair=(10, 11) prod_digits=376"
+66-31,31,M,2,Mountain Earthquake,A,Relief Inventory,2.4919,0.0655,0.026,41.2,1.08,2924,2924,value,baseline_gap=0.0%,,cap=333 wt=333/333 crates=44
+66-31,31,M,2,Mountain Earthquake,B,Route Planning,0.3206,0.1285,0.401,24.03,12.53,184,184,target_cost_sum,bfs_ratio=1.0x,,reach=55->2 cut=True
+66-31,31,M,2,Mountain Earthquake,C,Rescue Scheduling,0.211,0.0651,0.309,9.34,2.47,1650,1241,window_value,dp_gain=+32.96%,,dp_cnt=23 max_cnt=24 eft_cnt=24
+66-31,31,M,2,Mountain Earthquake,D,Emergency Queue,0.5462,5.9128,10.825,10.68,10.59,180169,180169,weighted_wait,checksum_match=True,,released=377 max_wait=376 last_t=376
+66-31,31,M,2,Mountain Earthquake,E,Radio Logs,2.6693,3.7931,1.421,44.92,0.62,17689,20100,encoded_bits,huff_save=12.0%,True,matches=5 ed=14<=19 (greedy=64)
+66-31,31,M,2,Mountain Earthquake,F,Network Planning,0.1429,0.097,0.679,6.99,10.02,1508,1713,cable_cost,mst_save=11.97%,,edges=54 post_wave_comp=19
+66-31,31,M,2,Mountain Earthquake,G,Chains & Cuts,0.8755,0.0571,0.065,28.94,1.43,250926,7332952,matrix_ops,mat_save=96.58% drum=766/766,,drum_dp=766 drum_greedy=766
+66-31,31,M,2,Mountain Earthquake,H,Hard Planning,10.455,1.6798,0.161,453.2,5.59,3958,4804,tsp_plus_vc,sat=True/True rat=True/False tsp=3948/4784 vc=10/20,,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-31,31,M,2,Mountain Earthquake,I,Nearest & Checksums,1.8244,4.4769,2.454,28.58,18.56,14225,14225,min_sq_dist,exact_match=True,True,"pair=(2, 7) prod_digits=544"
+66-32,32,M,3,Coastal Cyclone,A,Relief Inventory,2.0968,0.0856,0.041,37.87,1.13,2598,2598,value,baseline_gap=0.0%,,cap=260 wt=260/260 crates=38
+66-32,32,M,3,Coastal Cyclone,B,Route Planning,0.4652,0.1282,0.276,23.81,12.28,244,283,target_cost_sum,bfs_ratio=1.16x,,reach=47->2 cut=True
+66-32,32,M,3,Coastal Cyclone,C,Rescue Scheduling,0.1091,0.0316,0.29,4.36,0.9,153,108,window_value,dp_gain=+41.67%,,dp_cnt=3 max_cnt=3 eft_cnt=3
+66-32,32,M,3,Coastal Cyclone,D,Emergency Queue,0.8051,8.3892,10.42,15.68,15.71,84432,84432,weighted_wait,checksum_match=True,,released=481 max_wait=445 last_t=480
+66-32,32,M,3,Coastal Cyclone,E,Radio Logs,2.4129,3.6098,1.496,21.89,0.62,15667,18426,encoded_bits,huff_save=14.97%,True,matches=6 ed=9<=11 (greedy=38)
+66-32,32,M,3,Coastal Cyclone,F,Network Planning,0.1225,0.0935,0.763,6.38,9.77,1171,1551,cable_cost,mst_save=24.5%,,edges=46 post_wave_comp=28
+66-32,32,M,3,Coastal Cyclone,G,Chains & Cuts,2.2573,0.0519,0.023,79.12,1.21,186758,1205451,matrix_ops,mat_save=84.51% drum=1075/1075,,drum_dp=1075 drum_greedy=1075
+66-32,32,M,3,Coastal Cyclone,H,Hard Planning,9.2595,0.5222,0.056,451.59,5.27,3092,4426,tsp_plus_vc,sat=True/True rat=True/False tsp=3084/4410 vc=8/16,,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-32,32,M,3,Coastal Cyclone,I,Nearest & Checksums,2.8523,1.9732,0.692,33.97,21.92,2813,2813,min_sq_dist,exact_match=True,True,"pair=(8, 9) prod_digits=648"
+66-33,33,M,4,Urban Flash Flood,A,Relief Inventory,2.2289,0.058,0.026,24.72,0.8,1754,1740,value,baseline_gap=0.8%,,cap=217 wt=217/213 crates=25
+66-33,33,M,4,Urban Flash Flood,B,Route Planning,0.7786,0.4254,0.546,19.2,8.8,185,283,target_cost_sum,bfs_ratio=1.53x,,reach=36->29 cut=True
+66-33,33,M,4,Urban Flash Flood,C,Rescue Scheduling,0.2734,0.0939,0.343,7.3,1.28,1748,1404,window_value,dp_gain=+24.5%,,dp_cnt=24 max_cnt=25 eft_cnt=25
+66-33,33,M,4,Urban Flash Flood,D,Emergency Queue,1.5755,25.6997,16.312,18.36,18.4,102094,102094,weighted_wait,checksum_match=True,,released=530 max_wait=483 last_t=530
+66-33,33,M,4,Urban Flash Flood,E,Radio Logs,4.0288,6.6735,1.656,21.91,0.62,11367,12930,encoded_bits,huff_save=12.09%,True,matches=7 ed=9<=14 (greedy=50)
+66-33,33,M,4,Urban Flash Flood,F,Network Planning,0.6276,0.2125,0.339,5.49,8.76,708,1307,cable_cost,mst_save=45.83%,,edges=35 post_wave_comp=6
+66-33,33,M,4,Urban Flash Flood,G,Chains & Cuts,4.0658,0.389,0.096,58.46,1.49,457228,9602529,matrix_ops,mat_save=95.24% drum=1292/1292,,drum_dp=1292 drum_greedy=1292
+66-33,33,M,4,Urban Flash Flood,H,Hard Planning,33.5005,2.8728,0.086,968.02,5.59,3874,3984,tsp_plus_vc,sat=True/True rat=True/False tsp=3870/3976 vc=4/8,,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-33,33,M,4,Urban Flash Flood,I,Nearest & Checksums,0.9048,0.7819,0.864,23.07,15.0,8285,8285,min_sq_dist,exact_match=True,True,"pair=(2, 7) prod_digits=440"
+66-34,34,M,5,Landslide Corridor,A,Relief Inventory,2.3241,0.0714,0.031,40.54,1.12,2794,2787,value,baseline_gap=0.25%,,cap=310 wt=310/307 crates=43
+66-34,34,M,5,Landslide Corridor,B,Route Planning,0.3092,0.0824,0.266,17.67,8.49,377,377,target_cost_sum,bfs_ratio=1.0x,,reach=41->8 cut=True
+66-34,34,M,5,Landslide Corridor,C,Rescue Scheduling,0.0823,0.0292,0.355,4.76,0.86,1396,1164,window_value,dp_gain=+19.93%,,dp_cnt=21 max_cnt=22 eft_cnt=22
+66-34,34,M,5,Landslide Corridor,D,Emergency Queue,0.3366,2.5561,7.594,4.62,4.9,24383,24383,weighted_wait,checksum_match=True,,released=251 max_wait=212 last_t=252
+66-34,34,M,5,Landslide Corridor,E,Radio Logs,2.3268,4.8465,2.083,15.25,0.62,19774,22458,encoded_bits,huff_save=11.95%,True,matches=6 ed=8<=13 (greedy=40)
+66-34,34,M,5,Landslide Corridor,F,Network Planning,0.0973,0.0654,0.672,5.12,8.29,1245,1245,cable_cost,mst_save=0.0%,,edges=40 post_wave_comp=22
+66-34,34,M,5,Landslide Corridor,G,Chains & Cuts,1.2401,0.0592,0.048,41.85,1.55,348243,5928474,matrix_ops,mat_save=94.13% drum=1378/1378,,drum_dp=1378 drum_greedy=1378
+66-34,34,M,5,Landslide Corridor,H,Hard Planning,631.6508,2.0539,0.003,65.84,5.51,4324,4772,tsp_plus_vc,sat=True/True rat=True/False tsp=4322/4768 vc=2/4,,tsp_method=BranchAndBound vc_method=FPT-BranchAndBound
+66-34,34,M,5,Landslide Corridor,I,Nearest & Checksums,2.6481,1.9012,0.718,30.92,19.38,410,410,min_sq_dist,exact_match=True,True,"pair=(8, 9) prod_digits=583"
+66-35,35,M,6,Outbreak Camp,A,Relief Inventory,3.9894,0.0804,0.02,52.52,1.14,3051,3044,value,baseline_gap=0.23%,,cap=410 wt=410/407 crates=46
+66-35,35,M,6,Outbreak Camp,B,Route Planning,0.5251,0.1088,0.207,23.75,12.03,233,260,target_cost_sum,bfs_ratio=1.116x,,reach=44->1 cut=True
+66-35,35,M,6,Outbreak Camp,C,Rescue Scheduling,0.1522,0.055,0.361,7.31,1.27,1626,1388,window_value,dp_gain=+17.15%,,dp_cnt=22 max_cnt=24 eft_cnt=24
+66-35,35,M,6,Outbreak Camp,D,Emergency Queue,0.6053,5.7444,9.49,10.83,10.87,53072,53072,weighted_wait,checksum_match=True,,released=386 max_wait=327 last_t=385
+66-35,35,M,6,Outbreak Camp,E,Radio Logs,2.502,3.508,1.402,14.63,0.82,12671,17280,encoded_bits,huff_save=26.67%,True,matches=19 ed=7<=8 (greedy=41)
+66-35,35,M,6,Outbreak Camp,F,Network Planning,0.099,0.0947,0.957,5.98,9.52,1129,1317,cable_cost,mst_save=14.27%,,edges=43 post_wave_comp=40
+66-35,35,M,6,Outbreak Camp,G,Chains & Cuts,1.5501,0.0523,0.034,52.41,1.24,189788,8018367,matrix_ops,mat_save=97.63% drum=957/957,,drum_dp=957 drum_greedy=957
+66-35,35,M,6,Outbreak Camp,H,Hard Planning,19.9282,0.5811,0.029,967.86,5.27,3702,4738,tsp_plus_vc,sat=True/True rat=True/False tsp=3698/4730 vc=4/8,,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-35,35,M,6,Outbreak Camp,I,Nearest & Checksums,1.3987,1.335,0.954,31.18,20.28,3845,3845,min_sq_dist,exact_match=True,True,"pair=(1, 9) prod_digits=599"
+66-36,36,M,1,Delta Flood,A,Relief Inventory,1.9933,0.1241,0.062,36.69,1.03,2638,2637,value,baseline_gap=0.04%,,cap=273 wt=273/273 crates=36
+66-36,36,M,1,Delta Flood,B,Route Planning,1.1531,0.2093,0.182,25.77,12.38,204,218,target_cost_sum,bfs_ratio=1.069x,,reach=49->10 cut=True
+66-36,36,M,1,Delta Flood,C,Rescue Scheduling,0.1972,0.0634,0.322,5.44,0.95,1457,1290,window_value,dp_gain=+12.95%,,dp_cnt=22 max_cnt=22 eft_cnt=22
+66-36,36,M,1,Delta Flood,D,Emergency Queue,0.7458,3.3401,4.479,6.08,6.12,28989,28989,weighted_wait,checksum_match=True,,released=281 max_wait=251 last_t=280
+66-36,36,M,1,Delta Flood,E,Radio Logs,2.83,3.9807,1.407,43.7,0.62,16089,18300,encoded_bits,huff_save=12.08%,True,matches=5 ed=14<=17 (greedy=60)
+66-36,36,M,1,Delta Flood,F,Network Planning,0.1398,0.0987,0.706,6.59,9.86,1262,1591,cable_cost,mst_save=20.68%,,edges=48 post_wave_comp=23
+66-36,36,M,1,Delta Flood,G,Chains & Cuts,0.8145,0.0766,0.094,27.05,1.36,687824,4504164,matrix_ops,mat_save=84.73% drum=648/648,,drum_dp=648 drum_greedy=648
+66-36,36,M,1,Delta Flood,H,Hard Planning,83.3205,4.0556,0.049,65.15,5.99,3747,3770,tsp_plus_vc,sat=True/True rat=True/False tsp=3738/3752 vc=9/18,,tsp_method=BranchAndBound vc_method=FPT-BranchAndBound
+66-36,36,M,1,Delta Flood,I,Nearest & Checksums,1.3523,1.4191,1.049,31.25,19.98,3185,3185,min_sq_dist,exact_match=True,True,"pair=(9, 10) prod_digits=592"
+66-37,37,M,2,Mountain Earthquake,A,Relief Inventory,2.2117,0.068,0.031,39.58,0.97,2597,2597,value,baseline_gap=0.0%,,cap=325 wt=325/325 crates=38
+66-37,37,M,2,Mountain Earthquake,B,Route Planning,0.3647,0.0962,0.264,23.33,12.03,470,498,target_cost_sum,bfs_ratio=1.06x,,reach=43->1 cut=True
+66-37,37,M,2,Mountain Earthquake,C,Rescue Scheduling,0.1061,0.0381,0.359,5.81,1.02,1487,1113,window_value,dp_gain=+33.6%,,dp_cnt=19 max_cnt=22 eft_cnt=22
+66-37,37,M,2,Mountain Earthquake,D,Emergency Queue,0.4893,4.1355,8.452,9.12,8.46,120919,120919,weighted_wait,checksum_match=True,,released=333 max_wait=332 last_t=332
+66-37,37,M,2,Mountain Earthquake,E,Radio Logs,2.4318,3.6334,1.494,29.37,0.62,14642,16626,encoded_bits,huff_save=11.93%,True,matches=7 ed=11<=14 (greedy=46)
+66-37,37,M,2,Mountain Earthquake,F,Network Planning,0.0919,0.0729,0.793,5.97,9.52,1205,1362,cable_cost,mst_save=11.53%,,edges=42 post_wave_comp=40
+66-37,37,M,2,Mountain Earthquake,G,Chains & Cuts,1.087,0.0608,0.056,43.92,1.24,155284,3679854,matrix_ops,mat_save=95.78% drum=857/857,,drum_dp=857 drum_greedy=857
+66-37,37,M,2,Mountain Earthquake,H,Hard Planning,19.2478,3.8336,0.199,972.07,5.77,3953,4290,tsp_plus_vc,sat=True/False rat=True/False tsp=3944/4272 vc=9/18,,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-37,37,M,2,Mountain Earthquake,I,Nearest & Checksums,1.0895,1.0492,0.963,27.62,18.0,4537,4537,min_sq_dist,exact_match=True,True,"pair=(0, 7) prod_digits=528"
+66-38,38,M,3,Coastal Cyclone,A,Relief Inventory,1.5268,0.0625,0.041,31.94,0.95,2255,2254,value,baseline_gap=0.04%,,cap=247 wt=247/246 crates=33
+66-38,38,M,3,Coastal Cyclone,B,Route Planning,0.3365,0.0822,0.244,16.51,8.32,127,127,target_cost_sum,bfs_ratio=1.0x,,reach=40->6 cut=True
+66-38,38,M,3,Coastal Cyclone,C,Rescue Scheduling,0.074,0.0225,0.304,3.59,0.77,164,132,window_value,dp_gain=+24.24%,,dp_cnt=3 max_cnt=3 eft_cnt=3
+66-38,38,M,3,Coastal Cyclone,D,Emergency Queue,0.6296,7.3395,11.657,15.18,15.21,85786,85786,weighted_wait,checksum_match=True,,released=465 max_wait=414 last_t=464
+66-38,38,M,3,Coastal Cyclone,E,Radio Logs,2.8942,4.5794,1.582,61.37,0.62,19858,23358,encoded_bits,huff_save=14.98%,True,matches=6 ed=17<=22 (greedy=82)
+66-38,38,M,3,Coastal Cyclone,F,Network Planning,0.1163,0.0727,0.625,5.13,8.35,1097,1196,cable_cost,mst_save=8.28%,,edges=39 post_wave_comp=17
+66-38,38,M,3,Coastal Cyclone,G,Chains & Cuts,1.416,0.065,0.046,44.17,1.55,295788,4396174,matrix_ops,mat_save=93.27% drum=1121/1121,,drum_dp=1121 drum_greedy=1121
+66-38,38,M,3,Coastal Cyclone,H,Hard Planning,121.4244,2.9226,0.024,45.95,5.63,3750,4082,tsp_plus_vc,sat=True/True rat=True/False tsp=3744/4070 vc=6/12,,tsp_method=BranchAndBound vc_method=FPT-BranchAndBound
+66-38,38,M,3,Coastal Cyclone,I,Nearest & Checksums,1.1608,1.1769,1.014,28.62,18.38,8221,8221,min_sq_dist,exact_match=True,True,"pair=(2, 3) prod_digits=543"
+66-39,39,M,4,Urban Flash Flood,A,Relief Inventory,1.8627,0.0719,0.039,36.78,1.06,2665,2651,value,baseline_gap=0.53%,,cap=252 wt=252/250 crates=37
+66-39,39,M,4,Urban Flash Flood,B,Route Planning,0.8521,0.1586,0.186,27.66,13.0,187,228,target_cost_sum,bfs_ratio=1.219x,,reach=55->48 cut=False
+66-39,39,M,4,Urban Flash Flood,C,Rescue Scheduling,0.1527,0.0544,0.356,9.72,2.47,1730,1131,window_value,dp_gain=+52.96%,,dp_cnt=23 max_cnt=28 eft_cnt=28
+66-39,39,M,4,Urban Flash Flood,D,Emergency Queue,0.5131,4.8002,9.355,11.02,11.06,48707,48707,weighted_wait,checksum_match=True,,released=392 max_wait=344 last_t=391
+66-39,39,M,4,Urban Flash Flood,E,Radio Logs,2.1589,2.6698,1.237,44.39,0.62,11983,13626,encoded_bits,huff_save=12.06%,True,matches=5 ed=14<=17 (greedy=64)
+66-39,39,M,4,Urban Flash Flood,F,Network Planning,0.21,0.1419,0.676,7.63,10.48,1167,1982,cable_cost,mst_save=41.12%,,edges=54 post_wave_comp=7
+66-39,39,M,4,Urban Flash Flood,G,Chains & Cuts,1.6012,0.0768,0.048,47.02,1.76,635656,3502425,matrix_ops,mat_save=81.85% drum=1197/1197,,drum_dp=1197 drum_greedy=1197
+66-39,39,M,4,Urban Flash Flood,H,Hard Planning,4.392,1.5552,0.354,212.98,5.59,3615,4616,tsp_plus_vc,sat=True/True rat=True/False tsp=3612/4610 vc=3/6,,tsp_method=HeldKarp-DP vc_method=FPT-BranchAndBound
+66-39,39,M,4,Urban Flash Flood,I,Nearest & Checksums,1.4597,2.0924,1.433,34.15,22.01,6305,6305,min_sq_dist,exact_match=True,True,"pair=(3, 9) prod_digits=648"
+66-40,40,L,5,Landslide Corridor,A,Relief Inventory,125.3361,0.4427,0.004,1032.76,23.8,18980,18980,value,baseline_gap=0.0%,,cap=1698 wt=1698/1698 crates=272
+66-40,40,L,5,Landslide Corridor,B,Route Planning,3.8755,1.1499,0.297,321.03,145.59,3750,3750,target_cost_sum,bfs_ratio=1.0x,,reach=619->13 cut=True
+66-40,40,L,5,Landslide Corridor,C,Rescue Scheduling,1.5565,0.7521,0.483,104.18,30.95,3827,2229,window_value,dp_gain=+71.69%,,dp_cnt=46 max_cnt=52 eft_cnt=52
+66-40,40,L,5,Landslide Corridor,D,Emergency Queue,3.1432,152.5168,48.523,165.2,165.36,1650647,1650647,weighted_wait,checksum_match=True,,released=2178 max_wait=1933 last_t=2177
+66-40,40,L,5,Landslide Corridor,E,Radio Logs,23.6076,33.4754,1.418,581.66,1.17,128974,145980,encoded_bits,huff_save=11.65%,True,matches=27 ed=51<=52 (greedy=260)
+66-40,40,L,5,Landslide Corridor,F,Network Planning,1.3689,0.8523,0.623,75.91,143.08,18998,18998,cable_cost,mst_save=0.0%,,edges=618 post_wave_comp=208
+66-40,40,L,5,Landslide Corridor,G,Chains & Cuts,140.152,0.317,0.002,1113.29,28.83,801624,36337847,matrix_ops,mat_save=97.79% drum=13515/13515,,drum_dp=13515 drum_greedy=13515
+66-40,40,L,5,Landslide Corridor,H,Hard Planning,31.3173,13.7558,0.439,1213.02,1193.12,15824,18656,tsp_plus_vc,sat=True/False rat=True/False tsp=15786/18582 vc=38/74,,tsp_method=NN+2Opt vc_method=DegreeGreedy+Prune
+66-40,40,L,5,Landslide Corridor,I,Nearest & Checksums,33.2219,96.9562,2.918,225.05,149.28,13,13,min_sq_dist,exact_match=True,True,"pair=(217, 229) prod_digits=4432"
+66-41,41,L,6,Outbreak Camp,A,Relief Inventory,209.4887,0.4524,0.002,1049.59,22.88,18741,18741,value,baseline_gap=0.0%,,cap=1786 wt=1786/1786 crates=272
+66-41,41,L,6,Outbreak Camp,B,Route Planning,7.8228,1.3221,0.169,427.77,149.99,338,350,target_cost_sum,bfs_ratio=1.036x,,reach=627->1 cut=True
+66-41,41,L,6,Outbreak Camp,C,Rescue Scheduling,1.4301,0.5381,0.376,89.44,26.52,3709,2754,window_value,dp_gain=+34.68%,,dp_cnt=46 max_cnt=50 eft_cnt=50
+66-41,41,L,6,Outbreak Camp,D,Emergency Queue,3.4785,143.7933,41.338,154.1,154.27,1491781,1491781,weighted_wait,checksum_match=True,,released=2118 max_wait=1892 last_t=2117
+66-41,41,L,6,Outbreak Camp,E,Radio Logs,27.5491,27.9371,1.014,784.8,0.73,103867,140196,encoded_bits,huff_save=25.91%,True,matches=16 ed=56<=58 (greedy=263)
+66-41,41,L,6,Outbreak Camp,F,Network Planning,1.6265,1.2474,0.767,94.63,147.49,17360,20927,cable_cost,mst_save=17.04%,,edges=626 post_wave_comp=323
+66-41,41,L,6,Outbreak Camp,G,Chains & Cuts,142.8891,0.2506,0.002,1236.38,19.39,1134196,35359884,matrix_ops,mat_save=96.79% drum=6205/6205,,drum_dp=6205 drum_greedy=6205
+66-41,41,L,6,Outbreak Camp,H,Hard Planning,37.5469,11.5781,0.308,1074.02,1053.92,15126,17426,tsp_plus_vc,sat=True/False rat=True/False tsp=15078/17340 vc=48/86,,tsp_method=NN+2Opt vc_method=DegreeGreedy+Prune
+66-41,41,L,6,Outbreak Camp,I,Nearest & Checksums,30.8283,93.0114,3.017,216.69,143.1,10,10,min_sq_dist,exact_match=True,True,"pair=(57, 159) prod_digits=4279"
+66-42,42,L,1,Delta Flood,A,Relief Inventory,223.4893,0.6108,0.003,1893.1,29.23,24964,24964,value,baseline_gap=0.0%,,cap=2652 wt=2652/2652 crates=361
+66-42,42,L,1,Delta Flood,B,Route Planning,4.894,1.075,0.22,302.11,140.03,327,384,target_cost_sum,bfs_ratio=1.174x,,reach=522->352 cut=True
+66-42,42,L,1,Delta Flood,C,Rescue Scheduling,1.7126,0.6463,0.377,106.07,31.73,3856,3012,window_value,dp_gain=+28.02%,,dp_cnt=48 max_cnt=53 eft_cnt=53
+66-42,42,L,1,Delta Flood,D,Emergency Queue,3.9254,205.6303,52.385,235.66,235.82,2199577,2199577,weighted_wait,checksum_match=True,,released=2533 max_wait=2261 last_t=2533
+66-42,42,L,1,Delta Flood,E,Radio Logs,18.8254,28.6566,1.522,431.96,0.98,118189,133728,encoded_bits,huff_save=11.62%,True,matches=21 ed=41<=42 (greedy=192)
+66-42,42,L,1,Delta Flood,F,Network Planning,1.4539,1.0249,0.705,68.46,137.01,14343,16893,cable_cost,mst_save=15.1%,,edges=521 post_wave_comp=101
+66-42,42,L,1,Delta Flood,G,Chains & Cuts,146.8152,0.2441,0.002,1266.41,20.99,928826,31643745,matrix_ops,mat_save=97.06% drum=5511/5511,,drum_dp=5511 drum_greedy=5511
+66-42,42,L,1,Delta Flood,H,Hard Planning,32.0567,11.1703,0.348,966.23,946.11,14985,17880,tsp_plus_vc,sat=True/False rat=True/False tsp=14950/17814 vc=35/66,,tsp_method=NN+2Opt vc_method=DegreeGreedy+Prune
+66-42,42,L,1,Delta Flood,I,Nearest & Checksums,41.5824,161.6764,3.888,269.98,178.31,34,34,min_sq_dist,exact_match=True,True,"pair=(36, 77) prod_digits=5352"
+66-43,43,L,2,Mountain Earthquake,A,Relief Inventory,211.3024,0.5644,0.003,1713.92,25.84,23818,23816,value,baseline_gap=0.01%,,cap=2666 wt=2666/2666 crates=355
+66-43,43,L,2,Mountain Earthquake,B,Route Planning,4.5348,1.3799,0.304,307.89,146.8,666,704,target_cost_sum,bfs_ratio=1.057x,,reach=613->4 cut=True
+66-43,43,L,2,Mountain Earthquake,C,Rescue Scheduling,2.0437,1.3864,0.678,100.05,29.84,3680,2673,window_value,dp_gain=+37.67%,,dp_cnt=46 max_cnt=50 eft_cnt=50
+66-43,43,L,2,Mountain Earthquake,D,Emergency Queue,5.9228,417.2458,70.447,258.38,258.52,8127483,8127483,weighted_wait,checksum_match=True,,released=2630 max_wait=2508 last_t=2629
+66-43,43,L,2,Mountain Earthquake,E,Radio Logs,26.8356,29.1719,1.087,596.44,0.89,124987,141528,encoded_bits,huff_save=11.69%,True,matches=20 ed=45<=47 (greedy=266)
+66-43,43,L,2,Mountain Earthquake,F,Network Planning,1.5671,1.0107,0.645,74.18,144.3,18288,19062,cable_cost,mst_save=4.06%,,edges=612 post_wave_comp=238
+66-43,43,L,2,Mountain Earthquake,G,Chains & Cuts,80.5753,0.3109,0.004,743.67,25.64,794988,25117568,matrix_ops,mat_save=96.83% drum=9171/9171,,drum_dp=9171 drum_greedy=9171
+66-43,43,L,2,Mountain Earthquake,H,Hard Planning,50.7882,14.3694,0.283,1397.31,1377.23,16895,20276,tsp_plus_vc,sat=True/False rat=True/False tsp=16824/20142 vc=71/134,,tsp_method=NN+2Opt vc_method=DegreeGreedy+Prune
+66-43,43,L,2,Mountain Earthquake,I,Nearest & Checksums,39.0933,116.9079,2.99,242.58,160.47,17,17,min_sq_dist,exact_match=True,True,"pair=(93, 159) prod_digits=4783"
+66-44,44,L,3,Coastal Cyclone,A,Relief Inventory,135.8683,0.5343,0.004,1159.58,23.3,19651,19651,value,baseline_gap=0.0%,,cap=1947 wt=1947/1947 crates=283
+66-44,44,L,3,Coastal Cyclone,B,Route Planning,7.6037,3.052,0.401,377.74,143.21,480,497,target_cost_sum,bfs_ratio=1.035x,,reach=551->3 cut=True
+66-44,44,L,3,Coastal Cyclone,C,Rescue Scheduling,1.9853,0.7503,0.378,74.96,31.89,148,113,window_value,dp_gain=+30.97%,,dp_cnt=3 max_cnt=3 eft_cnt=3
+66-44,44,L,3,Coastal Cyclone,D,Emergency Queue,7.171,194.6911,27.15,189.07,189.23,1778559,1778559,weighted_wait,checksum_match=True,,released=2282 max_wait=2066 last_t=2281
+66-44,44,L,3,Coastal Cyclone,E,Radio Logs,30.8087,34.6615,1.125,727.62,1.04,126892,148968,encoded_bits,huff_save=14.82%,True,matches=23 ed=47<=52 (greedy=276)
+66-44,44,L,3,Coastal Cyclone,F,Network Planning,1.5884,1.1384,0.717,91.92,140.71,14673,18490,cable_cost,mst_save=20.64%,,edges=550 post_wave_comp=198
+66-44,44,L,3,Coastal Cyclone,G,Chains & Cuts,100.4714,0.2239,0.002,923.28,19.33,1417059,32790853,matrix_ops,mat_save=95.68% drum=6844/6844,,drum_dp=6844 drum_greedy=6844
+66-44,44,L,3,Coastal Cyclone,H,Hard Planning,54.5554,12.7719,0.234,1144.71,1124.73,15451,18014,tsp_plus_vc,sat=True/False rat=True/False tsp=15402/17924 vc=49/90,,tsp_method=NN+2Opt vc_method=DegreeGreedy+Prune
+66-44,44,L,3,Coastal Cyclone,I,Nearest & Checksums,32.772,89.8835,2.743,220.49,145.54,5,5,min_sq_dist,exact_match=True,True,"pair=(67, 191) prod_digits=4360"
+66-45,45,L,4,Urban Flash Flood,A,Relief Inventory,238.2989,0.5618,0.002,1777.78,25.46,23568,23561,value,baseline_gap=0.03%,,cap=2812 wt=2812/2810 crates=360
+66-45,45,L,4,Urban Flash Flood,B,Route Planning,8.1312,1.6814,0.207,513.58,162.03,398,406,target_cost_sum,bfs_ratio=1.02x,,reach=586->561 cut=False
+66-45,45,L,4,Urban Flash Flood,C,Rescue Scheduling,1.3669,0.641,0.469,85.76,25.63,3520,2737,window_value,dp_gain=+28.61%,,dp_cnt=49 max_cnt=52 eft_cnt=52
+66-45,45,L,4,Urban Flash Flood,D,Emergency Queue,3.5592,168.3869,47.31,189.11,189.27,1766040,1766040,weighted_wait,checksum_match=True,,released=2283 max_wait=2072 last_t=2282
+66-45,45,L,4,Urban Flash Flood,E,Radio Logs,28.6471,31.7653,1.109,623.64,1.04,150050,169740,encoded_bits,huff_save=11.6%,True,matches=23 ed=52<=55 (greedy=247)
+66-45,45,L,4,Urban Flash Flood,F,Network Planning,2.3291,1.599,0.687,82.71,158.78,14324,21049,cable_cost,mst_save=31.95%,,edges=585 post_wave_comp=21
+66-45,45,L,4,Urban Flash Flood,G,Chains & Cuts,107.7026,0.2656,0.002,972.99,21.11,1039176,8939034,matrix_ops,mat_save=88.37% drum=7605/7605,,drum_dp=7605 drum_greedy=7605
+66-45,45,L,4,Urban Flash Flood,H,Hard Planning,37.4349,14.1548,0.378,1397.98,1377.76,16088,17850,tsp_plus_vc,sat=True/False rat=True/False tsp=16070/17814 vc=18/36,,tsp_method=NN+2Opt vc_method=DegreeGreedy+Prune
+66-45,45,L,4,Urban Flash Flood,I,Nearest & Checksums,38.9319,121.8206,3.129,237.58,157.16,16,16,min_sq_dist,exact_match=True,True,"pair=(35, 63) prod_digits=4711"
+66-46,46,X,5,Landslide Corridor,A,Relief Inventory,796.6935,1.342,0.002,5065.57,72.88,50572,50572,value,baseline_gap=0.0%,,cap=6154 wt=6150/6150 crates=615
+66-46,46,X,5,Landslide Corridor,B,Route Planning,8.7474,1.4742,0.169,442.7,149.75,249,259,target_cost_sum,bfs_ratio=1.04x,,reach=614->200 cut=True
+66-46,46,X,5,Landslide Corridor,C,Rescue Scheduling,1.5056,0.5668,0.376,94.86,28.52,3670,2827,window_value,dp_gain=+29.82%,,dp_cnt=44 max_cnt=51 eft_cnt=51
+66-46,46,X,5,Landslide Corridor,D,Emergency Queue,4.8625,216.2217,44.467,251.53,251.7,2289914,2289914,weighted_wait,checksum_match=True,,released=2593 max_wait=2335 last_t=2592
+66-46,46,X,5,Landslide Corridor,E,Radio Logs,24.0011,25.7311,1.072,602.64,1.04,120058,135816,encoded_bits,huff_save=11.6%,True,matches=23 ed=52<=57 (greedy=245)
+66-46,46,X,5,Landslide Corridor,F,Network Planning,1.6345,1.26,0.771,95.79,147.25,16117,20949,cable_cost,mst_save=23.07%,,edges=613 post_wave_comp=226
+66-46,46,X,5,Landslide Corridor,G,Chains & Cuts,132.0181,0.2982,0.002,1166.25,23.33,895450,9355353,matrix_ops,mat_save=90.43% drum=7440/7440,,drum_dp=7440 drum_greedy=7440
+66-46,46,X,5,Landslide Corridor,H,Hard Planning,28.0764,8.9156,0.318,1046.84,1027.04,15311,16854,tsp_plus_vc,sat=True/True rat=True/True tsp=15240/16728 vc=71/126,,tsp_method=NN+2Opt vc_method=DegreeGreedy+Prune
+66-46,46,X,5,Landslide Corridor,I,Nearest & Checksums,156.8021,700.6159,4.468,646.59,429.48,18,18,min_sq_dist,exact_match=True,True,"pair=(105, 157) prod_digits=12799"
+66-47,47,X,6,Outbreak Camp,A,Relief Inventory,0.0319,0.0128,0.401,1.56,0.35,96,55,value,baseline_gap=42.71%,,cap=20 wt=20/11 crates=2
+66-47,47,X,6,Outbreak Camp,B,Route Planning,3.5281,1.0256,0.291,278.96,139.26,486,582,target_cost_sum,bfs_ratio=1.198x,,reach=523->300 cut=True
+66-47,47,X,6,Outbreak Camp,C,Rescue Scheduling,2.5577,0.6733,0.263,108.93,32.31,4027,3025,window_value,dp_gain=+33.12%,,dp_cnt=49 max_cnt=52 eft_cnt=52
+66-47,47,X,6,Outbreak Camp,D,Emergency Queue,5.9552,272.5458,45.766,324.66,324.82,3117210,3117210,weighted_wait,checksum_match=True,,released=2957 max_wait=2663 last_t=2957
+66-47,47,X,6,Outbreak Camp,E,Radio Logs,27.8086,34.6636,1.247,696.23,1.11,132745,150168,encoded_bits,huff_save=11.6%,True,matches=25 ed=51<=52 (greedy=279)
+66-47,47,X,6,Outbreak Camp,F,Network Planning,1.4148,0.9029,0.638,68.07,136.75,15110,16706,cable_cost,mst_save=9.55%,,edges=522 post_wave_comp=110
+66-47,47,X,6,Outbreak Camp,G,Chains & Cuts,137.5248,0.4292,0.003,1008.93,26.3,868152,3895848,matrix_ops,mat_save=77.72% drum=7324/7324,,drum_dp=7324 drum_greedy=7324
+66-47,47,X,6,Outbreak Camp,H,Hard Planning,34.69,8.8365,0.255,1153.23,1133.7,15868,18122,tsp_plus_vc,sat=True/True rat=True/False tsp=15834/18056 vc=34/66,,tsp_method=NN+2Opt vc_method=DegreeGreedy+Prune
+66-47,47,X,6,Outbreak Camp,I,Nearest & Checksums,2.2033,26.5103,12.032,27.8,3.37,5,5,min_sq_dist,exact_match=True,True,"pair=(69, 187) prod_digits=95"
+66-48,48,X,1,Delta Flood,A,Relief Inventory,388.5142,0.5717,0.001,1885.14,26.74,24540,24536,value,baseline_gap=0.02%,,cap=2854 wt=2854/2853 crates=365
+66-48,48,X,1,Delta Flood,B,Route Planning,9.4015,2.8813,0.306,1233.98,667.98,12,134,target_cost_sum,bfs_ratio=11.167x,,reach=1600->924 cut=False
+66-48,48,X,1,Delta Flood,C,Rescue Scheduling,1.6162,0.7034,0.435,110.06,32.83,3929,2949,window_value,dp_gain=+33.23%,,dp_cnt=50 max_cnt=54 eft_cnt=54
+66-48,48,X,1,Delta Flood,D,Emergency Queue,4.9773,157.6182,31.667,161.6,161.77,1761443,1761443,weighted_wait,checksum_match=True,,released=2158 max_wait=1934 last_t=2157
+66-48,48,X,1,Delta Flood,E,Radio Logs,30.9379,42.7751,1.383,361.31,1.36,155778,176220,encoded_bits,huff_save=11.6%,True,matches=31 ed=37<=38 (greedy=136)
+66-48,48,X,1,Delta Flood,F,Network Planning,5.3382,3.3543,0.628,244.96,595.48,40715,40795,cable_cost,mst_save=0.2%,,edges=1599 post_wave_comp=130
+66-48,48,X,1,Delta Flood,G,Chains & Cuts,80.6877,0.2253,0.003,626.04,20.93,595622,10571868,matrix_ops,mat_save=94.37% drum=8492/8492,,drum_dp=8492 drum_greedy=8492
+66-48,48,X,1,Delta Flood,H,Hard Planning,35.6935,16.9963,0.476,1133.62,1113.86,15169,18340,tsp_plus_vc,sat=True/True rat=True/True tsp=15138/18278 vc=31/62,,tsp_method=NN+2Opt vc_method=DegreeGreedy+Prune
+66-48,48,X,1,Delta Flood,I,Nearest & Checksums,39.0732,140.7328,3.602,249.19,164.61,5,5,min_sq_dist,exact_match=True,True,"pair=(10, 107) prod_digits=4935"
+66-49,49,X,2,Mountain Earthquake,A,Relief Inventory,313.0165,0.5072,0.002,1389.85,22.23,20458,20454,value,baseline_gap=0.02%,,cap=2453 wt=2453/2452 crates=307
+66-49,49,X,2,Mountain Earthquake,B,Route Planning,4.641,1.0837,0.234,289.77,142.67,477,489,target_cost_sum,bfs_ratio=1.025x,,reach=562->11 cut=True
+66-49,49,X,2,Mountain Earthquake,C,Rescue Scheduling,1.4286,0.5424,0.38,83.78,25.2,3372,1878,window_value,dp_gain=+79.55%,,dp_cnt=45 max_cnt=50 eft_cnt=50
+66-49,49,X,2,Mountain Earthquake,D,Emergency Queue,5.4331,350.8514,64.577,312.55,312.71,2714130,2714130,weighted_wait,checksum_match=True,,released=2891 max_wait=2616 last_t=2890
+66-49,49,X,2,Mountain Earthquake,E,Radio Logs,90.7626,456.6739,5.032,4709.12,2354.82,60000,360000,encoded_bits,huff_save=83.33%,True,matches=119942 ed=43<=48 (greedy=244)
+66-49,49,X,2,Mountain Earthquake,F,Network Planning,1.5714,1.1414,0.726,68.6,140.17,15966,17561,cable_cost,mst_save=9.08%,,edges=561 post_wave_comp=215
+66-49,49,X,2,Mountain Earthquake,G,Chains & Cuts,54.7992,0.2874,0.005,460.05,24.36,438322,6095068,matrix_ops,mat_save=92.81% drum=7846/7846,,drum_dp=7846 drum_greedy=7846
+66-49,49,X,2,Mountain Earthquake,H,Hard Planning,33.9205,9.1169,0.269,1093.23,1073.61,15106,17950,tsp_plus_vc,sat=True/True rat=True/False tsp=15084/17906 vc=22/44,,tsp_method=NN+2Opt vc_method=DegreeGreedy+Prune
+66-49,49,X,2,Mountain Earthquake,I,Nearest & Checksums,41.4103,133.9628,3.235,210.74,139.5,1,1,min_sq_dist,exact_match=True,True,"pair=(76, 135) prod_digits=4168"

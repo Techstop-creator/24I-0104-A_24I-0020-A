@@ -1,0 +1,52 @@
+================================================================================
+LIFELINE RELIEF-COMMAND SAMPLE OUTPUT — CASE 66-20
+Tier: M | Scenario 3: Coastal Cyclone
+================================================================================
+
+[Module A - Relief Inventory] Capacity=289 kg
+  DP Optimal : Value=2831, Weight=289, Crates=[2, 5, 6, 7, 8, 9, 13, 17, 24, 25, 26, 27, 29, 33, 35]...
+  Greedy Base: Value=2813, Weight=286
+
+[Module B - Route Planning] Targets=[35, 29, 26]
+  Target 35: Dijkstra cost=86 (hops=5, path=[0, 3, 31, 38, 40, 35]) | BFS cost=86 (hops=5)
+  Target 29: Dijkstra cost=88 (hops=5, path=[0, 3, 21, 1, 13, 29]) | BFS cost=104 (hops=4)
+  Target 26: Dijkstra cost=74 (hops=3, path=[0, 3, 34, 26]) | BFS cost=74 (hops=3)
+  Reachable locations: Base=45 -> After all waves=1
+    After Wave 1: reachable=37, cut_targets=[]
+    After Wave 2: reachable=36, cut_targets=[]
+    After Wave 3: reachable=29, cut_targets=[29]
+    After Wave 4: reachable=20, cut_targets=[29]
+    After Wave 5: reachable=1, cut_targets=[35, 29, 26]
+
+[Module C - Rescue Scheduling]
+  Weighted DP: max_value=236, count=3, selected_sample=[1, 4, 19]
+  Greedy EFT : count=3, total_value=157
+
+[Module D - Emergency Priority Queue]
+  Released=425, MaxWait=372, WeightedWait=66607, ChecksumMatch=checksum_match=True
+  First 5 dispatches (tick, alarm_id, arr_tick, priority): [(0, 1, 0, 1), (1, 4, 1, 6), (2, 6, 2, 10), (3, 5, 2, 8), (4, 7, 4, 6)]
+
+[Module E - Radio Logs]
+  Pattern counts (KMP == Naive): [3, 1, 1, 1, 1, 0]
+  Edit distance: DP=12 (bound=17) vs Greedy=65
+  Edit script sample: [('KEEP', 'P'), ('KEEP', 'G'), ('KEEP', 'H'), ('KEEP', 'Q'), ('KEEP', 'R'), ('KEEP', 'C'), ('DEL', 'A'), ('KEEP', 'D'), ('KEEP', 'P'), ('KEEP', 'L')]
+  Huffman bits=16737 (5.10 bpc) vs Fixed 6-bit=19692
+
+[Module F - Backbone Cable Network]
+  Kruskal MST: cost=1257 (44 edges) | Post-waves cost=644 (22 comps)
+  BFS Tree   : cost=1412
+
+[Module G - Pipeline Chains & Drum Cuts]
+  Matrix Chain: DP min_ops=91974 vs Sequential=364440
+  Parenthesization preview: ((M1 * (M2 * (M3 * (M4 * (M5 * (M6 * (M7 * (M8 * (M9 * (M10 * (M11 * (M12 * (M13 * (M14 * ...
+  Drum Cutting: DP max_rev=313 (cuts sample=[1, 1, 1, 1, 1, 12, 12, 12, 12]) vs Greedy=313
+
+[Module H - Hard Planning Questions]
+  3-SAT   : DPLL SAT=True (4 branches) vs RandomWalk=83/83
+  Rations : BitsetDP found=True (sum=1244/1244) vs Greedy=False (1227)
+  TSP Tour: HeldKarp-DP len=4278 vs NN=5420
+  Vertex Cover: FPT-BranchAndBound k=2 vs 2-Approx k=4
+
+[Module I - Nearest Sites & Serial Checksums]
+  Closest pair=(3, 10), min_sq_dist=7184
+  Checksum digits: A=320, B=328, Prod=647 digits (prefix=453618356265727684273790...), ExactMatch=True
